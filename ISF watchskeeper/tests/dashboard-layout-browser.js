@@ -1,0 +1,25 @@
+'use strict';
+const assert = require('node:assert/strict');
+(async () => {
+  const page = (await (await fetch(`http://127.0.0.1:${process.env.NAVIUM_CDP_PORT||9333}/json`)).json()).find(p => p.type === 'page' && p.url.startsWith('http://127.0.0.1:8000/'));
+  assert.ok(page, 'Disposable localhost browser required');
+  const ws = new WebSocket(page.webSocketDebuggerUrl); await new Promise((r,j) => {ws.onopen=r;ws.onerror=j;});
+  let id=0; const pending=new Map();
+  ws.onmessage=({data})=>{const m=JSON.parse(data), p=pending.get(m.id);if(p){pending.delete(m.id);m.error?p.reject(Error(m.error.message)):p.resolve(m.result);}};
+  const call=(method,params={})=>new Promise((resolve,reject)=>{const n=++id;pending.set(n,{resolve,reject});ws.send(JSON.stringify({id:n,method,params}));});
+  const evaluate=async expression=>(await call('Runtime.evaluate',{expression,returnByValue:true})).result.value;
+  await call('Emulation.setDeviceMetricsOverride',{width:1600,height:1000,deviceScaleFactor:1,mobile:false});
+  const expr=`(()=>NV.CT._sandbox({role:'admin',now:'2026-04-01T00:00:00Z'},()=>{NV.views.dashboard();return true}))()`;
+  await evaluate(expr);
+  const read=`JSON.stringify(Object.fromEntries(['.dash-live','.dash-side-panels','.dash-recent','.dash-insights','.dash-crew-layout','.dash-crew-layout > .card'].map(s=>{const r=document.querySelector(s).getBoundingClientRect();return [s,{x:r.x,y:r.y,width:r.width,height:r.height}]})))`;
+  const desktop=JSON.parse(await evaluate(read));
+  assert.ok(desktop['.dash-side-panels'].x>desktop['.dash-live'].x+desktop['.dash-live'].width-2,'N/C panel is right of live panel');
+  assert.ok(desktop['.dash-insights'].y>desktop['.dash-recent'].y,'schedule and actions follow recent N/C records');
+  assert.ok(Math.abs(desktop['.dash-crew-layout'].width-desktop['.dash-crew-layout > .card'].width)<2,'crew table uses full available width');
+  const ratio=desktop['.dash-live'].width/(desktop['.dash-live'].width+desktop['.dash-side-panels'].width);assert.ok(ratio>.62&&ratio<.68,`desktop ratio ${ratio}`);
+  const image=await Promise.race([call('Page.captureScreenshot',{format:'png'}),new Promise(r=>setTimeout(()=>r(null),5000))]);
+  if(image?.data){const target=require('path').join(require('os').tmpdir(),'navium-dashboard-layout.png');require('fs').writeFileSync(target,Buffer.from(image.data,'base64'));console.log('Screenshot: '+target);} else console.log('Screenshot capture unavailable');
+  await call('Emulation.setDeviceMetricsOverride',{width:760,height:900,deviceScaleFactor:1,mobile:false});
+  const narrow=JSON.parse(await evaluate(read));assert.ok(narrow['.dash-side-panels'].y>narrow['.dash-live'].y+narrow['.dash-live'].height-2,'narrow layout stacks panels');
+  await call('Emulation.clearDeviceMetricsOverride');ws.close();console.log('Dashboard desktop layout and responsive stacking passed');
+})().catch(e=>{console.error(e);process.exitCode=1;});

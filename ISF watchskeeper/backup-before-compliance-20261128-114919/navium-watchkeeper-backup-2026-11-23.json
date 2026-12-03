@@ -1,0 +1,748 @@
+{
+  "app": "navium-watchkeeper",
+  "exported": "2026-11-23T05:55:28.905Z",
+  "data": {
+    "meta": {
+      "schema": 1,
+      "created": "2026-11-23T05:53:12.525Z"
+    },
+    "vessel": {
+      "name": "MV NAVIUM SPIRIT",
+      "imo": "9734512",
+      "flag": "Marshall Islands",
+      "callSign": "V7NS4",
+      "port": "Majuro",
+      "company": "Navium Ship Management Pte Ltd",
+      "master": "Capt. Lars Andersen",
+      "type": "Bulk Carrier",
+      "gt": "43,850"
+    },
+    "report": {
+      "title": "Record of Hours of Rest / Work",
+      "footer": "I agree that this record is an accurate reflection of the hours of rest of the seafarer concerned.",
+      "sig1": "Master or authorised person",
+      "sig2": "Seafarer"
+    },
+    "ranks": [
+      {
+        "id": "rk1",
+        "name": "Master",
+        "dept": "Deck",
+        "order": 0,
+        "schedule": "000000000000000011111111001111111100000000000000",
+        "portSchedule": "000000000000000011111111001111111100000000000000"
+      },
+      {
+        "id": "rk2",
+        "name": "Chief Officer",
+        "dept": "Deck",
+        "order": 1,
+        "schedule": "000000002222222200111100000000002222222200000000",
+        "portSchedule": "000000000000111111111111001111111111000000000000"
+      },
+      {
+        "id": "rk3",
+        "name": "2nd Officer",
+        "dept": "Deck",
+        "order": 2,
+        "schedule": "222222220000000000001100222222220000000000000000",
+        "portSchedule": "222222222222000000000000222222222222000000000000"
+      },
+      {
+        "id": "rk4",
+        "name": "3rd Officer",
+        "dept": "Deck",
+        "order": 3,
+        "schedule": "000000000000000022222222001111000000000022222222",
+        "portSchedule": "000000000000222222222222000000000000222222222222"
+      },
+      {
+        "id": "rk5",
+        "name": "Bosun",
+        "dept": "Deck",
+        "order": 4,
+        "schedule": "000000000000000011111111001111111100000000000000",
+        "portSchedule": "000000000000001111111111001111111100000000000000"
+      },
+      {
+        "id": "rk6",
+        "name": "AB",
+        "dept": "Deck",
+        "order": 5,
+        "schedule": "222222220000000011110000222222220000000000000000",
+        "portSchedule": "222222222222000000000000222222222222000000000000"
+      },
+      {
+        "id": "rk7",
+        "name": "OS",
+        "dept": "Deck",
+        "order": 6,
+        "schedule": "000000000000000011111111001111111100000000000000",
+        "portSchedule": "000000000000000011111111001111111100000000000000"
+      },
+      {
+        "id": "rk8",
+        "name": "Chief Engineer",
+        "dept": "Engine",
+        "order": 7,
+        "schedule": "000000000000000011111111001111111100000000000000",
+        "portSchedule": "000000000000000011111111001111111100000000000000"
+      },
+      {
+        "id": "rk9",
+        "name": "2nd Engineer",
+        "dept": "Engine",
+        "order": 8,
+        "schedule": "000000000000001111111111001111111100000000000000",
+        "portSchedule": "000000000000001111111111001111111100000000000000"
+      },
+      {
+        "id": "rk10",
+        "name": "3rd Engineer",
+        "dept": "Engine",
+        "order": 9,
+        "schedule": "000000000000000011111111001111111111000000000000",
+        "portSchedule": "000000000000000011111111001111111100000000000000"
+      },
+      {
+        "id": "rk11",
+        "name": "Oiler",
+        "dept": "Engine",
+        "order": 10,
+        "schedule": "000000002222222200110000000000002222222200000000",
+        "portSchedule": "000000000000000011111111001111111100000000000000"
+      },
+      {
+        "id": "rk12",
+        "name": "Chief Cook",
+        "dept": "Catering",
+        "order": 11,
+        "schedule": "000000000000111111110011111100001111110000000000",
+        "portSchedule": "000000000000111111110011111100001111110000000000"
+      }
+    ],
+    "holidayLists": [
+      {
+        "id": "hl1",
+        "name": "Philippines",
+        "dates": [
+          {
+            "date": "2025-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2025-04-09",
+            "name": "Araw ng Kagitingan"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Labour Day"
+          },
+          {
+            "date": "2025-06-12",
+            "name": "Independence Day"
+          },
+          {
+            "date": "2025-08-31",
+            "name": "National Heroes Day"
+          },
+          {
+            "date": "2025-11-30",
+            "name": "Bonifacio Day"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2025-12-30",
+            "name": "Rizal Day"
+          },
+          {
+            "date": "2025-12-31",
+            "name": "New Year's Eve"
+          },
+          {
+            "date": "2026-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2026-04-09",
+            "name": "Araw ng Kagitingan"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Labour Day"
+          },
+          {
+            "date": "2026-06-12",
+            "name": "Independence Day"
+          },
+          {
+            "date": "2026-08-31",
+            "name": "National Heroes Day"
+          },
+          {
+            "date": "2026-11-30",
+            "name": "Bonifacio Day"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2026-12-30",
+            "name": "Rizal Day"
+          },
+          {
+            "date": "2026-12-31",
+            "name": "New Year's Eve"
+          },
+          {
+            "date": "2027-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2027-04-09",
+            "name": "Araw ng Kagitingan"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Labour Day"
+          },
+          {
+            "date": "2027-06-12",
+            "name": "Independence Day"
+          },
+          {
+            "date": "2027-08-31",
+            "name": "National Heroes Day"
+          },
+          {
+            "date": "2027-11-30",
+            "name": "Bonifacio Day"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2027-12-30",
+            "name": "Rizal Day"
+          },
+          {
+            "date": "2027-12-31",
+            "name": "New Year's Eve"
+          },
+          {
+            "date": "2026-11-24",
+            "name": "Gurunanak"
+          }
+        ]
+      },
+      {
+        "id": "hl2",
+        "name": "International (ITF)",
+        "dates": [
+          {
+            "date": "2025-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "May Day"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2025-12-26",
+            "name": "Boxing Day"
+          },
+          {
+            "date": "2026-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "May Day"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2026-12-26",
+            "name": "Boxing Day"
+          },
+          {
+            "date": "2027-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "May Day"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2027-12-26",
+            "name": "Boxing Day"
+          }
+        ]
+      }
+    ],
+    "crew": [
+      {
+        "id": "cr1",
+        "name": "ANDERSEN LARS",
+        "rankId": "rk1",
+        "nationality": "Norwegian",
+        "payrollNo": "NV-1040",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": false,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 0,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm1",
+            "from": "2026-09-14",
+            "to": "2027-03-13"
+          }
+        ]
+      },
+      {
+        "id": "cr2",
+        "name": "KOWALSKI PIOTR",
+        "rankId": "rk2",
+        "nationality": "Polish",
+        "payrollNo": "NV-1047",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": true,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 14.5,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm2",
+            "from": "2026-10-06",
+            "to": "2027-02-06"
+          }
+        ]
+      },
+      {
+        "id": "cr3",
+        "name": "SANTOS MIGUEL REYES",
+        "rankId": "rk3",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1054",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": true,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 9.8,
+          "currency": "$",
+          "holidayListId": "hl1"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm3",
+            "from": "2026-08-20",
+            "to": "2026-12-18"
+          }
+        ]
+      },
+      {
+        "id": "cr4",
+        "name": "DE JESUS ARUN",
+        "rankId": "rk4",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1061",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": false,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 0,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm4",
+            "from": "2026-09-29",
+            "to": "2027-01-22"
+          }
+        ]
+      },
+      {
+        "id": "cr5",
+        "name": "FERNANDO DALOPHINES LAGUAN",
+        "rankId": "rk5",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1068",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": true,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 5.5,
+          "currency": "$",
+          "holidayListId": "hl1"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm5",
+            "from": "2026-10-14",
+            "to": "2027-01-12"
+          }
+        ]
+      },
+      {
+        "id": "cr6",
+        "name": "BAUTISTA JOEL",
+        "rankId": "rk6",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1075",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": true,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 4.2,
+          "currency": "$",
+          "holidayListId": "hl1"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm6",
+            "from": "2026-07-26",
+            "to": "2026-12-05"
+          }
+        ]
+      },
+      {
+        "id": "cr7",
+        "name": "PETROV DMITRI",
+        "rankId": "rk8",
+        "nationality": "Russian",
+        "payrollNo": "NV-1082",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": false,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 0,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm7",
+            "from": "2026-10-24",
+            "to": "2027-04-22"
+          }
+        ]
+      },
+      {
+        "id": "cr8",
+        "name": "NAIR RAHUL",
+        "rankId": "rk9",
+        "nationality": "Indian",
+        "payrollNo": "NV-1089",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": true,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 11,
+          "currency": "$",
+          "holidayListId": "hl2"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm8",
+            "from": "2026-09-22",
+            "to": "2027-01-20"
+          }
+        ]
+      },
+      {
+        "id": "cr9",
+        "name": "MENDOZA CARLO",
+        "rankId": "rk11",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1096",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": true,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 4,
+          "currency": "$",
+          "holidayListId": "hl1"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm9",
+            "from": "2026-11-05",
+            "to": "2027-05-02"
+          }
+        ]
+      },
+      {
+        "id": "cr10",
+        "name": "DELA CRUZ RAMON",
+        "rankId": "rk12",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1103",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": true,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 4.5,
+          "currency": "$",
+          "holidayListId": "hl1"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm10",
+            "from": "2026-09-04",
+            "to": "2027-01-02"
+          }
+        ]
+      },
+      {
+        "id": "cr11",
+        "name": "OLSEN ERIK",
+        "rankId": "rk6",
+        "nationality": "Danish",
+        "payrollNo": "NV-1110",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": false,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 0,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm11",
+            "from": "2026-03-08",
+            "to": "2026-09-09"
+          }
+        ]
+      },
+      {
+        "id": "cr12",
+        "name": "WANJIRU PETER",
+        "rankId": "rk7",
+        "nationality": "Kenyan",
+        "payrollNo": "NV-1117",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": false,
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 0,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm12",
+            "from": "2026-12-02",
+            "to": "2027-07-01"
+          }
+        ]
+      }
+    ],
+    "hours": {
+      "cr4": {
+        "2026-11-14": {
+          "s": "222222222222000022222222001111111100000022222222",
+          "c": "Port arrival, mooring stations"
+        },
+        "2026-11-15": {
+          "s": "000000000000000022222222001111001111000022222222",
+          "c": "Cargo operations"
+        },
+        "2026-11-20": {
+          "s": "000000000000000022222222001100000000000022222222",
+          "c": ""
+        }
+      },
+      "cr2": {
+        "2026-11-11": {
+          "s": "000000222222222200001111110000222222222200001110",
+          "c": "Loading — ballast operations"
+        },
+        "2026-11-12": {
+          "s": "000000002222222200111111000000002222222200000000",
+          "c": ""
+        }
+      },
+      "cr5": {
+        "2026-11-03": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-04": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-07": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-10": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-11": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-17": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-18": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-21": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-22": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-09": {
+          "s": "000000000000000011111111001111000000000000000000",
+          "c": ""
+        }
+      },
+      "cr6": {
+        "2026-11-19": {
+          "s": "222222220000000011110110222222220000000000000000",
+          "c": "Abandon ship / fire drill"
+        }
+      },
+      "cr8": {
+        "2026-11-16": {
+          "s": "000000000000001111111111111111111111111111111100",
+          "c": "Main engine repair — fuel pump"
+        }
+      },
+      "cr10": {
+        "2026-11-21": {
+          "s": "000000000011111111110011111111001111111100000000",
+          "c": "Crew celebration"
+        }
+      }
+    },
+    "signoff": {
+      "cr3": [
+        "2026-10"
+      ],
+      "cr6": [
+        "2026-10"
+      ]
+    },
+    "rules": {
+      "active": "stcw2010",
+      "opa90": false,
+      "manila": false,
+      "custom": {
+        "minRest24": 10,
+        "minRest7d": 77,
+        "maxPeriods": 2,
+        "minLong": 6,
+        "maxInterval": 14,
+        "maxWork24": 14,
+        "maxWork7d": 72
+      }
+    },
+    "settings": {
+      "theme": "light"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+'use strict';
+// Route-level access checks with demo users in a disposable local browser.
+const assert=require('node:assert/strict');
+(async()=>{
+  const page=(await(await fetch('http://127.0.0.1:9333/json')).json()).find(p=>p.type==='page'&&p.url.startsWith('http://127.0.0.1:8000/'));
+  assert.ok(page,'Disposable browser required'); const w=new WebSocket(page.webSocketDebuggerUrl);await new Promise((r,j)=>{w.onopen=r;w.onerror=j});
+  const expression=`(()=>{const admin=NV.auth.user,crew=NV.store.data.users.find(u=>u.role==='crew'&&u.crewId),paths=['/dashboard','/crew','/crew/new','/crew/cr1','/hours','/hours/cr1','/admin/users','/attendance','/reports','/admin/rules','/regulations','/admin/ranks','/admin/holidays','/admin/vessel','/admin/vessel-schedule','/options','/compliance','/compliance/cr1','/terminal','/events','/records','/alerts','/ncs','/exceptions','/obligations','/approvals','/audit','/regtests','/simulate','/portal','/health','/traceability','/packages','/api'];const out={admin:{},crew:{}};if(admin?.role!=='admin'||!crew)throw Error('Expected isolated demo accounts');try{for(const role of ['admin','crew']){NV.auth.user=role==='admin'?admin:crew;for(const p of paths){NV.guard=null;NV.router.go(p,true);out[role][p]={to:location.hash,error:document.body.innerText.includes('Something went wrong')}}}for(const p of ['/crew/cr2','/hours/cr2','/compliance/cr2']){NV.guard=null;NV.router.go(p,true);out.crew[p]={to:location.hash,error:document.body.innerText.includes('Something went wrong')}}out.otherAPI=NV.api.request('GET','/api/v1/timesheets?seafarerId=cr2&month=2026-11').status;return out}finally{NV.auth.user=admin;NV.guard=null;NV.router.go('/dashboard',true)}})()`;
+  const x=await new Promise((resolve,reject)=>{w.onmessage=({data})=>{let m=JSON.parse(data);if(m.id!==1)return;m.result?.exceptionDetails?reject(Error(m.result.exceptionDetails.text)):resolve(m.result.result.value)};w.send(JSON.stringify({id:1,method:'Runtime.evaluate',params:{expression,returnByValue:true}}))});
+  for(const [role,routes] of Object.entries({admin:x.admin,crew:x.crew}))for(const [p,route] of Object.entries(routes))assert.equal(route.error,false,role+' '+p+' rendered an error');
+  for(const p of ['/admin/users','/admin/rules','/admin/vessel','/admin/vessel-schedule','/options','/records','/ncs','/audit','/health','/api'])assert.equal(x.crew[p].to,'#/dashboard',p+' must redirect');
+  for(const p of ['/crew/cr2','/hours/cr2','/compliance/cr2'])assert.ok(x.crew[p].to.endsWith('/cr1'),p+' must redirect to the current crew member');
+  assert.equal(x.otherAPI,403);console.log('34 Administrator and Crew routes plus cross-crew access checks passed');w.close();
+})().catch(e=>{console.error(e);process.exitCode=1});

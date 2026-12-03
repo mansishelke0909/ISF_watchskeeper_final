@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Navium Crew & Watchkeeper</title>
+  <meta name="description" content="Navium Crew & Watchkeeper Management System — hours of work/rest, STCW/MLC compliance, overtime and official reports.">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="logged-out">
+  <div id="login-root"></div>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#/dashboard">
+        <img class="brand-logo" src="assets/logo-light.png" alt="Navium logo" width="46" height="46">
+        <span class="brand-text"><strong>Navium</strong><small>Crew &amp; Watchkeeper</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <div class="nav-label">Operations</div>
+        <a href="#/dashboard" data-nav="dashboard"><span data-icon="grid"></span>Dashboard</a>
+        <a href="#/crew" data-nav="crew" class="all-only"><span data-icon="users"></span>Crew Listing</a><a href="#/crew" data-nav="crew" class="own-only"><span data-icon="user"></span>My Profile</a>
+        <a href="#/hours" data-nav="myhours" id="navMyHours" class="crew-only hide"><span data-icon="user"></span>My Hours</a>
+        <a href="#/hours" data-nav="hours" class="all-only"><span data-icon="clock"></span>Work / Rest Hours</a>
+        <a href="#/attendance" data-nav="attendance"><span data-icon="clipboard"></span>Attendance</a>
+        <a href="#/reports" data-nav="reports"><span data-icon="file"></span>Reports</a>
+        <div class="nav-label ct all-only">CrewTime</div>
+        <a href="#/compliance" data-nav="compliance" class="all-only"><span data-icon="shieldCheck"></span>Compliance</a>
+        <a href="#/terminal" data-nav="terminal"><span data-icon="user"></span>Terminal Simulator</a>
+        <a href="#/events" data-nav="events" class="all-only"><span data-icon="list"></span>Event Journal</a>
+        <a href="#/records" data-nav="records" class="all-only"><span data-icon="edit"></span>Work Records</a>
+        <a href="#/alerts" data-nav="alerts" class="all-only"><span data-icon="alert"></span>Alerts <span class="chip danger sm hide" id="navAlerts"></span></a>
+        <a href="#/ncs" data-nav="ncs" class="all-only"><span data-icon="clipboard"></span>N/C Register</a>
+        <a href="#/exceptions" data-nav="exceptions" class="all-only"><span data-icon="anchor"></span>Exceptions &amp; Suspension</a>
+        <a href="#/simulate" data-nav="simulate" class="all-only"><span data-icon="chart"></span>Schedule Simulation</a>
+        <a href="#/obligations" data-nav="obligations" class="all-only"><span data-icon="clock"></span>Rest Planning</a>
+        <a href="#/approvals" data-nav="approvals" class="all-only"><span data-icon="check"></span>Approvals <span class="chip warn sm hide" id="navApprovals"></span></a>
+        <a href="#/audit" data-nav="audit" class="all-only"><span data-icon="database"></span>Audit Log</a>
+        <a href="#/regtests" data-nav="regtests" class="all-only"><span data-icon="play"></span>Regulatory Tests</a>
+        <a href="#/packages" data-nav="packages" class="all-only"><span data-icon="upload"></span>Configuration &amp; Sync</a>
+        <a href="#/api" data-nav="api" class="sysadmin-only"><span data-icon="database"></span>API Console</a>
+        <a href="#/traceability" data-nav="traceability" class="all-only"><span data-icon="table"></span>Traceability</a>
+        <a href="#/health" data-nav="health" class="all-only"><span data-icon="sliders"></span>System Health</a>
+        <div class="nav-label all-only">Administration</div>
+        <a href="#/admin/rules" data-nav="rules" class="all-only"><span data-icon="shield"></span>Regulatory Profiles</a>
+        <a href="#/regulations" data-nav="regulations" class="all-only"><span data-icon="layers"></span>Regulations Guide</a>
+        <a href="#/admin/ranks" data-nav="ranks" class="all-only"><span data-icon="award"></span>Ranks &amp; Schedules</a>
+        <a href="#/admin/holidays" data-nav="holidays" class="all-only"><span data-icon="calendar"></span>Holiday Lists</a>
+        <a href="#/admin/vessel" data-nav="vessel" class="all-only"><span data-icon="ship"></span>Vessel &amp; Report Info</a>
+        <a href="#/admin/users" data-nav="users" class="sysadmin-only"><span data-icon="users"></span>User Accounts</a>
+        <a href="#/options" data-nav="options" class="all-only"><span data-icon="sliders"></span>Options &amp; Backup</a>
+      </nav>
+      <div class="sidebar-foot" id="sidebarFoot"></div>
+    </aside>
+    <div class="scrim" id="scrim"></div>
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu"><span data-icon="menu"></span></button>
+        <div class="page-heading">
+          <h1 id="pageTitle">Dashboard</h1>
+          <p id="pageSub"></p>
+        </div>
+        <div class="topbar-right">
+          <a class="chip" id="shipTime" href="#/records?tab=clock" title="Ship’s time and UTC offset"></a>
+          <a class="chip all-only" id="syncChip" href="#/health" title="Rule package and synchronisation"></a>
+          <a class="chip chip-regime" id="regimeChip" href="#/admin/rules"></a>
+          <span class="topbar-date" id="topDate"></span>
+          <button class="icon-btn" id="themeBtn" aria-label="Toggle theme"><span data-icon="moon"></span></button>
+          <div class="user-menu" id="userMenu"></div>
+        </div>
+      </header>
+      <main id="view" class="view"></main>
+    </div>
+  </div>
+  <div id="print-root" class="print-root" hidden></div>
+  <div id="modal-root"></div>
+  <div id="toast-root" class="toast-root"></div>
+
+  <script src="js/core.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/compliance.js"></script>
+  <script src="js/ct/model.js"></script>
+  <script src="js/ct/engine.js"></script>
+  <script src="js/ct/workflow.js"></script>
+  <script src="js/ct/demo.js"></script>
+  <script src="js/ct/regtests.js"></script>
+  <script src="js/ct/api.js"></script>
+  <script src="js/ct/inttests.js"></script>
+  <script src="js/ct/trace.js"></script>
+  <script src="js/ct/trace-src.js"></script>
+  <script src="js/ct/trace-view.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/views/dashboard.js"></script>
+  <script src="js/views/crew.js"></script>
+  <script src="js/views/hours.js"></script>
+  <script src="js/views/attendance.js"></script>
+  <script src="js/views/reports-isf.js"></script>
+  <script src="js/views/reports.js"></script>
+  <script src="js/views/admin.js"></script>
+  <script src="js/views/options.js"></script>
+  <script src="js/views/regulations.js"></script>
+  <script src="js/views/users.js"></script>
+  <script src="js/views/ct-ops.js"></script>
+  <script src="js/views/ct-compliance.js"></script>
+  <script src="js/views/ct-profiles.js"></script>
+  <script src="js/views/ct-more.js"></script>
+  <script src="js/views/ct-api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

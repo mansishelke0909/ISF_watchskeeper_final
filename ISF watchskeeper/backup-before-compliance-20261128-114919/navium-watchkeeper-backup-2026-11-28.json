@@ -1,0 +1,4179 @@
+{
+  "app": "navium-watchkeeper",
+  "exported": "2026-11-28T06:24:38.812Z",
+  "data": {
+    "meta": {
+      "schema": 1,
+      "created": "2026-11-28T04:49:35.421Z",
+      "ct1": true,
+      "officers": true,
+      "ctDemo": true
+    },
+    "vessel": {
+      "name": "MV NAVIUM SPIRIT",
+      "imo": "9734512",
+      "flag": "Marshall Islands",
+      "callSign": "V7NS4",
+      "port": "Majuro",
+      "company": "Navium Ship Management Pte Ltd",
+      "master": "Capt. Lars Andersen",
+      "type": "Bulk Carrier",
+      "gt": "43,850",
+      "isTanker": false,
+      "beyondBoundary": true,
+      "utcOffset": 330
+    },
+    "report": {
+      "title": "Record of Hours of Rest / Work",
+      "footer": "I agree that this record is an accurate reflection of the hours of rest of the seafarer concerned.",
+      "sig1": "Master or authorised person",
+      "sig2": "Seafarer"
+    },
+    "ranks": [
+      {
+        "id": "rk1",
+        "name": "Master",
+        "dept": "Deck",
+        "order": 0,
+        "schedule": "000000000000000011111111001111111100000000000000",
+        "portSchedule": "000000000000000011111111001111111100000000000000"
+      },
+      {
+        "id": "rk2",
+        "name": "Chief Officer",
+        "dept": "Deck",
+        "order": 1,
+        "schedule": "000000002222222211110000000000002222222200000000",
+        "portSchedule": "000000000000111111111111001111111111000000000000"
+      },
+      {
+        "id": "rk3",
+        "name": "2nd Officer",
+        "dept": "Deck",
+        "order": 2,
+        "schedule": "222222220000000000001111222222220000000000000000",
+        "portSchedule": "222222222222000000000000222222222222000000000000"
+      },
+      {
+        "id": "rk4",
+        "name": "3rd Officer",
+        "dept": "Deck",
+        "order": 3,
+        "schedule": "000000000000000022222222111100000000000022222222",
+        "portSchedule": "000000000000222222222222000000000000222222222222"
+      },
+      {
+        "id": "rk5",
+        "name": "Bosun",
+        "dept": "Deck",
+        "order": 4,
+        "schedule": "000000000000000011111111001111111100000000000000",
+        "portSchedule": "000000000000001111111111001111111100000000000000"
+      },
+      {
+        "id": "rk6",
+        "name": "AB",
+        "dept": "Deck",
+        "order": 5,
+        "schedule": "222222220000000000001111222222220000000000000000",
+        "portSchedule": "222222222222000000000000222222222222000000000000"
+      },
+      {
+        "id": "rk7",
+        "name": "OS",
+        "dept": "Deck",
+        "order": 6,
+        "schedule": "000000000000000011111111001111111100000000000000",
+        "portSchedule": "000000000000000011111111001111111100000000000000"
+      },
+      {
+        "id": "rk8",
+        "name": "Chief Engineer",
+        "dept": "Engine",
+        "order": 7,
+        "schedule": "000000000000000011111111001111111100000000000000",
+        "portSchedule": "000000000000000011111111001111111100000000000000"
+      },
+      {
+        "id": "rk9",
+        "name": "2nd Engineer",
+        "dept": "Engine",
+        "order": 8,
+        "schedule": "000000000000001111111111001111111100000000000000",
+        "portSchedule": "000000000000001111111111001111111100000000000000"
+      },
+      {
+        "id": "rk10",
+        "name": "3rd Engineer",
+        "dept": "Engine",
+        "order": 9,
+        "schedule": "000000000000000011111111001111111111000000000000",
+        "portSchedule": "000000000000000011111111001111111100000000000000"
+      },
+      {
+        "id": "rk11",
+        "name": "Oiler",
+        "dept": "Engine",
+        "order": 10,
+        "schedule": "000000002222222211000000000000002222222200000000",
+        "portSchedule": "000000000000000011111111001111111100000000000000"
+      },
+      {
+        "id": "rk12",
+        "name": "Chief Cook",
+        "dept": "Catering",
+        "order": 11,
+        "schedule": "000000000000111111110111111100001111110000000000",
+        "portSchedule": "000000000000111111110111111100001111110000000000"
+      }
+    ],
+    "holidayLists": [
+      {
+        "id": "hl1",
+        "name": "Philippines",
+        "dates": [
+          {
+            "date": "2025-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2025-04-09",
+            "name": "Araw ng Kagitingan"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "Labour Day"
+          },
+          {
+            "date": "2025-06-12",
+            "name": "Independence Day"
+          },
+          {
+            "date": "2025-08-31",
+            "name": "National Heroes Day"
+          },
+          {
+            "date": "2025-11-30",
+            "name": "Bonifacio Day"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2025-12-30",
+            "name": "Rizal Day"
+          },
+          {
+            "date": "2025-12-31",
+            "name": "New Year's Eve"
+          },
+          {
+            "date": "2026-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2026-04-09",
+            "name": "Araw ng Kagitingan"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "Labour Day"
+          },
+          {
+            "date": "2026-06-12",
+            "name": "Independence Day"
+          },
+          {
+            "date": "2026-08-31",
+            "name": "National Heroes Day"
+          },
+          {
+            "date": "2026-11-30",
+            "name": "Bonifacio Day"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2026-12-30",
+            "name": "Rizal Day"
+          },
+          {
+            "date": "2026-12-31",
+            "name": "New Year's Eve"
+          },
+          {
+            "date": "2027-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2027-04-09",
+            "name": "Araw ng Kagitingan"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "Labour Day"
+          },
+          {
+            "date": "2027-06-12",
+            "name": "Independence Day"
+          },
+          {
+            "date": "2027-08-31",
+            "name": "National Heroes Day"
+          },
+          {
+            "date": "2027-11-30",
+            "name": "Bonifacio Day"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2027-12-30",
+            "name": "Rizal Day"
+          },
+          {
+            "date": "2027-12-31",
+            "name": "New Year's Eve"
+          }
+        ]
+      },
+      {
+        "id": "hl2",
+        "name": "International (ITF)",
+        "dates": [
+          {
+            "date": "2025-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2025-05-01",
+            "name": "May Day"
+          },
+          {
+            "date": "2025-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2025-12-26",
+            "name": "Boxing Day"
+          },
+          {
+            "date": "2026-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2026-05-01",
+            "name": "May Day"
+          },
+          {
+            "date": "2026-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2026-12-26",
+            "name": "Boxing Day"
+          },
+          {
+            "date": "2027-01-01",
+            "name": "New Year's Day"
+          },
+          {
+            "date": "2027-05-01",
+            "name": "May Day"
+          },
+          {
+            "date": "2027-12-25",
+            "name": "Christmas Day"
+          },
+          {
+            "date": "2027-12-26",
+            "name": "Boxing Day"
+          }
+        ]
+      }
+    ],
+    "crew": [
+      {
+        "id": "cr1",
+        "name": "ANDERSEN LARS",
+        "rankId": "rk1",
+        "nationality": "Norwegian",
+        "payrollNo": "NV-1040",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": false,
+        "dob": "2000-12-04",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 0,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm1",
+            "from": "2026-09-19",
+            "to": "2027-03-18"
+          }
+        ]
+      },
+      {
+        "id": "cr2",
+        "name": "KOWALSKI PIOTR",
+        "rankId": "rk2",
+        "nationality": "Polish",
+        "payrollNo": "NV-1047",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": true,
+        "dob": "1993-10-26",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 14.5,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm2",
+            "from": "2026-10-11",
+            "to": "2027-02-11"
+          }
+        ]
+      },
+      {
+        "id": "cr3",
+        "name": "SANTOS MIGUEL REYES",
+        "rankId": "rk3",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1054",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": true,
+        "dob": "1986-09-17",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 9.8,
+          "currency": "$",
+          "holidayListId": "hl1"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm3",
+            "from": "2026-08-25",
+            "to": "2026-12-23"
+          }
+        ]
+      },
+      {
+        "id": "cr4",
+        "name": "DE JESUS ARUN",
+        "rankId": "rk4",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1061",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": false,
+        "dob": "1979-08-09",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 0,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm4",
+            "from": "2026-10-04",
+            "to": "2027-01-27"
+          }
+        ]
+      },
+      {
+        "id": "cr5",
+        "name": "FERNANDO DALOPHINES LAGUAN",
+        "rankId": "rk5",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1068",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": true,
+        "dob": "1972-06-30",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 5.5,
+          "currency": "$",
+          "holidayListId": "hl1"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm5",
+            "from": "2026-10-19",
+            "to": "2027-01-17"
+          }
+        ]
+      },
+      {
+        "id": "cr6",
+        "name": "BAUTISTA JOEL",
+        "rankId": "rk6",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1075",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": true,
+        "dob": "1995-05-15",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 4.2,
+          "currency": "$",
+          "holidayListId": "hl1"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm6",
+            "from": "2026-07-31",
+            "to": "2026-12-10"
+          }
+        ]
+      },
+      {
+        "id": "cr7",
+        "name": "PETROV DMITRI",
+        "rankId": "rk8",
+        "nationality": "Russian",
+        "payrollNo": "NV-1082",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": false,
+        "dob": "1988-04-05",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 0,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm7",
+            "from": "2026-10-29",
+            "to": "2027-04-27"
+          }
+        ]
+      },
+      {
+        "id": "cr8",
+        "name": "NAIR RAHUL",
+        "rankId": "rk9",
+        "nationality": "Indian",
+        "payrollNo": "NV-1089",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": true,
+        "dob": "1981-02-25",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 11,
+          "currency": "$",
+          "holidayListId": "hl2"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm8",
+            "from": "2026-09-27",
+            "to": "2027-01-25"
+          }
+        ]
+      },
+      {
+        "id": "cr9",
+        "name": "MENDOZA CARLO",
+        "rankId": "rk11",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1096",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": true,
+        "dob": "1974-01-17",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 4,
+          "currency": "$",
+          "holidayListId": "hl1"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm9",
+            "from": "2026-11-10",
+            "to": "2027-05-07"
+          }
+        ]
+      },
+      {
+        "id": "cr10",
+        "name": "DELA CRUZ RAMON",
+        "rankId": "rk12",
+        "nationality": "Filipino",
+        "payrollNo": "NV-1103",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": true,
+        "dob": "1996-12-01",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 4.5,
+          "currency": "$",
+          "holidayListId": "hl1"
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm10",
+            "from": "2026-09-09",
+            "to": "2027-01-07"
+          }
+        ]
+      },
+      {
+        "id": "cr11",
+        "name": "OLSEN ERIK",
+        "rankId": "rk6",
+        "nationality": "Danish",
+        "payrollNo": "NV-1110",
+        "comments": "",
+        "watchkeeper": true,
+        "overtimeEnabled": false,
+        "dob": "1989-10-23",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 0,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm11",
+            "from": "2026-03-13",
+            "to": "2026-09-14"
+          }
+        ]
+      },
+      {
+        "id": "cr12",
+        "name": "WANJIRU PETER",
+        "rankId": "rk7",
+        "nationality": "Kenyan",
+        "payrollNo": "NV-1117",
+        "comments": "",
+        "watchkeeper": false,
+        "overtimeEnabled": false,
+        "dob": "2009-08-04",
+        "overtime": {
+          "basicWd": 8,
+          "basicSat": 4,
+          "basicSun": 0,
+          "basicHol": 0,
+          "fixedOT": 85,
+          "rate": 0,
+          "currency": "$",
+          "holidayListId": ""
+        },
+        "schedule": "",
+        "terms": [
+          {
+            "id": "tm12",
+            "from": "2026-12-07",
+            "to": "2027-07-06"
+          }
+        ]
+      }
+    ],
+    "hours": {
+      "cr4": {
+        "2026-11-19": {
+          "s": "222222222222000022222222001111111100000022222222",
+          "c": "Port arrival, mooring stations"
+        },
+        "2026-11-20": {
+          "s": "000000000000000022222222001111001111000022222222",
+          "c": "Cargo operations"
+        },
+        "2026-11-25": {
+          "s": "000000000000000022222222001100000000000022222222",
+          "c": ""
+        }
+      },
+      "cr2": {
+        "2026-11-16": {
+          "s": "000000222222222200001111110000222222222200001110",
+          "c": "Loading — ballast operations"
+        },
+        "2026-11-17": {
+          "s": "000000002222222200111111000000002222222200000000",
+          "c": ""
+        }
+      },
+      "cr5": {
+        "2026-11-08": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-09": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-12": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-15": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-16": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-22": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-23": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-26": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-27": {
+          "s": "000000000000111111111111001111111111110000000000",
+          "c": "Deck maintenance"
+        },
+        "2026-11-14": {
+          "s": "000000000000000011111111001111000000000000000000",
+          "c": ""
+        }
+      },
+      "cr6": {
+        "2026-11-24": {
+          "s": "222222220000000011001111222222220000000000000000",
+          "c": "Abandon ship / fire drill",
+          "x": "drill"
+        }
+      },
+      "cr8": {
+        "2026-11-21": {
+          "s": "000000000000001111111111111111111111111111111100",
+          "c": "Main engine breakdown — fuel pump repair",
+          "x": "emergency"
+        }
+      },
+      "cr10": {
+        "2026-11-26": {
+          "s": "000000000011111111110011111111001111111100000000",
+          "c": "Crew celebration"
+        }
+      }
+    },
+    "signoff": {
+      "cr3": [
+        "2026-10"
+      ],
+      "cr6": [
+        "2026-10"
+      ]
+    },
+    "signatures": {},
+    "attendance": {
+      "cr1": {
+        "2026-11-18": {
+          "in": "2026-11-18T02:34:00.000Z",
+          "out": "2026-11-18T11:38:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-18T06:32:00.000Z",
+              "end": "2026-11-18T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-19": {
+          "in": "2026-11-19T02:30:00.000Z",
+          "out": "2026-11-19T11:30:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-19T06:30:00.000Z",
+              "end": "2026-11-19T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-20": {
+          "in": "2026-11-20T02:30:00.000Z",
+          "out": "2026-11-20T11:31:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-20T06:31:00.000Z",
+              "end": "2026-11-20T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-21": {
+          "in": "2026-11-21T02:30:00.000Z",
+          "out": "2026-11-21T11:32:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-21T06:32:00.000Z",
+              "end": "2026-11-21T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-22": {
+          "in": "2026-11-22T02:30:00.000Z",
+          "out": "2026-11-22T11:33:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-22T06:30:00.000Z",
+              "end": "2026-11-22T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-23": {
+          "in": "2026-11-23T02:30:00.000Z",
+          "out": "2026-11-23T11:34:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-23T06:31:00.000Z",
+              "end": "2026-11-23T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-24": {
+          "in": "2026-11-24T02:31:00.000Z",
+          "out": "2026-11-24T11:35:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-24T06:32:00.000Z",
+              "end": "2026-11-24T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-25": {
+          "in": "2026-11-25T02:32:00.000Z",
+          "out": "2026-11-25T11:36:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-25T06:30:00.000Z",
+              "end": "2026-11-25T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-26": {
+          "in": "2026-11-26T02:33:00.000Z",
+          "out": "2026-11-26T11:37:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-26T06:31:00.000Z",
+              "end": "2026-11-26T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-27": {
+          "in": "2026-11-27T02:34:00.000Z",
+          "out": "2026-11-27T11:38:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-27T06:32:00.000Z",
+              "end": "2026-11-27T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        }
+      },
+      "cr5": {
+        "2026-11-18": {
+          "in": "2026-11-18T02:30:00.000Z",
+          "out": "2026-11-18T11:34:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-18T06:31:00.000Z",
+              "end": "2026-11-18T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-19": {
+          "in": "2026-11-19T02:31:00.000Z",
+          "out": "2026-11-19T11:35:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-19T06:32:00.000Z",
+              "end": "2026-11-19T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-20": {
+          "in": "2026-11-20T02:32:00.000Z",
+          "out": "2026-11-20T11:36:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-20T06:30:00.000Z",
+              "end": "2026-11-20T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-21": {
+          "in": "2026-11-21T02:33:00.000Z",
+          "out": "2026-11-21T11:37:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-21T06:31:00.000Z",
+              "end": "2026-11-21T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-22": {
+          "in": "2026-11-22T00:34:00.000Z",
+          "out": "2026-11-22T13:38:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-22T06:32:00.000Z",
+              "end": "2026-11-22T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-23": {
+          "in": "2026-11-23T00:30:00.000Z",
+          "out": "2026-11-23T13:30:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-23T06:30:00.000Z",
+              "end": "2026-11-23T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-24": {
+          "in": "2026-11-24T02:30:00.000Z",
+          "out": "2026-11-24T11:31:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-24T06:31:00.000Z",
+              "end": "2026-11-24T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-25": {
+          "in": "2026-11-25T02:30:00.000Z",
+          "out": "2026-11-25T11:32:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-25T06:32:00.000Z",
+              "end": "2026-11-25T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-26": {
+          "in": "2026-11-26T00:30:00.000Z",
+          "out": "2026-11-26T13:33:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-26T06:30:00.000Z",
+              "end": "2026-11-26T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-27": {
+          "in": "2026-11-27T00:30:00.000Z",
+          "out": "2026-11-27T13:34:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-27T06:31:00.000Z",
+              "end": "2026-11-27T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        }
+      },
+      "cr7": {
+        "2026-11-18": {
+          "in": "2026-11-18T02:30:00.000Z",
+          "out": "2026-11-18T11:30:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-18T06:30:00.000Z",
+              "end": "2026-11-18T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-19": {
+          "in": "2026-11-19T02:30:00.000Z",
+          "out": "2026-11-19T11:31:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-19T06:31:00.000Z",
+              "end": "2026-11-19T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-20": {
+          "in": "2026-11-20T02:30:00.000Z",
+          "out": "2026-11-20T11:32:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-20T06:32:00.000Z",
+              "end": "2026-11-20T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-21": {
+          "in": "2026-11-21T02:30:00.000Z",
+          "out": "2026-11-21T11:33:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-21T06:30:00.000Z",
+              "end": "2026-11-21T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-22": {
+          "in": "2026-11-22T02:30:00.000Z",
+          "out": "2026-11-22T11:34:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-22T06:31:00.000Z",
+              "end": "2026-11-22T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-23": {
+          "in": "2026-11-23T02:31:00.000Z",
+          "out": "2026-11-23T11:35:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-23T06:32:00.000Z",
+              "end": "2026-11-23T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-24": {
+          "in": "2026-11-24T02:32:00.000Z",
+          "out": "2026-11-24T11:36:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-24T06:30:00.000Z",
+              "end": "2026-11-24T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-25": {
+          "in": "2026-11-25T02:33:00.000Z",
+          "out": "2026-11-25T11:37:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-25T06:31:00.000Z",
+              "end": "2026-11-25T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-26": {
+          "in": "2026-11-26T02:34:00.000Z",
+          "out": "2026-11-26T11:38:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-26T06:32:00.000Z",
+              "end": "2026-11-26T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-27": {
+          "in": "2026-11-27T02:30:00.000Z",
+          "out": "2026-11-27T11:30:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-27T06:30:00.000Z",
+              "end": "2026-11-27T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        }
+      },
+      "cr8": {
+        "2026-11-18": {
+          "in": "2026-11-18T01:31:00.000Z",
+          "out": "2026-11-18T11:35:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-18T06:32:00.000Z",
+              "end": "2026-11-18T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-19": {
+          "in": "2026-11-19T01:32:00.000Z",
+          "out": "2026-11-19T11:36:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-19T06:30:00.000Z",
+              "end": "2026-11-19T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-20": {
+          "in": "2026-11-20T01:33:00.000Z",
+          "out": "2026-11-20T11:37:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-20T06:31:00.000Z",
+              "end": "2026-11-20T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-21": {
+          "in": "2026-11-21T01:34:00.000Z",
+          "out": "2026-11-21T17:38:00.000Z",
+          "breaks": [],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-22": {
+          "in": "2026-11-22T01:30:00.000Z",
+          "out": "2026-11-22T11:30:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-22T06:30:00.000Z",
+              "end": "2026-11-22T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-23": {
+          "in": "2026-11-23T01:30:00.000Z",
+          "out": "2026-11-23T11:31:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-23T06:31:00.000Z",
+              "end": "2026-11-23T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-24": {
+          "in": "2026-11-24T01:30:00.000Z",
+          "out": "2026-11-24T11:32:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-24T06:32:00.000Z",
+              "end": "2026-11-24T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-25": {
+          "in": "2026-11-25T01:30:00.000Z",
+          "out": "2026-11-25T11:33:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-25T06:30:00.000Z",
+              "end": "2026-11-25T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-26": {
+          "in": "2026-11-26T01:30:00.000Z",
+          "out": "2026-11-26T11:34:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-26T06:31:00.000Z",
+              "end": "2026-11-26T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-27": {
+          "in": "2026-11-27T01:31:00.000Z",
+          "out": "2026-11-27T11:35:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-27T06:32:00.000Z",
+              "end": "2026-11-27T07:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        }
+      },
+      "cr10": {
+        "2026-11-18": {
+          "in": "2026-11-18T00:30:00.000Z",
+          "out": "2026-11-18T13:31:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-18T04:31:00.000Z",
+              "end": "2026-11-18T05:00:00.000Z"
+            },
+            {
+              "start": "2026-11-18T08:31:00.000Z",
+              "end": "2026-11-18T10:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-19": {
+          "in": "2026-11-19T00:30:00.000Z",
+          "out": "2026-11-19T13:32:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-19T04:32:00.000Z",
+              "end": "2026-11-19T05:00:00.000Z"
+            },
+            {
+              "start": "2026-11-19T08:32:00.000Z",
+              "end": "2026-11-19T10:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-20": {
+          "in": "2026-11-20T00:30:00.000Z",
+          "out": "2026-11-20T13:33:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-20T04:30:00.000Z",
+              "end": "2026-11-20T05:00:00.000Z"
+            },
+            {
+              "start": "2026-11-20T08:30:00.000Z",
+              "end": "2026-11-20T10:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-21": {
+          "in": "2026-11-21T00:30:00.000Z",
+          "out": "2026-11-21T13:34:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-21T04:31:00.000Z",
+              "end": "2026-11-21T05:00:00.000Z"
+            },
+            {
+              "start": "2026-11-21T08:31:00.000Z",
+              "end": "2026-11-21T10:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-22": {
+          "in": "2026-11-22T00:31:00.000Z",
+          "out": "2026-11-22T13:35:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-22T04:32:00.000Z",
+              "end": "2026-11-22T05:00:00.000Z"
+            },
+            {
+              "start": "2026-11-22T08:32:00.000Z",
+              "end": "2026-11-22T10:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-23": {
+          "in": "2026-11-23T00:32:00.000Z",
+          "out": "2026-11-23T13:36:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-23T04:30:00.000Z",
+              "end": "2026-11-23T05:00:00.000Z"
+            },
+            {
+              "start": "2026-11-23T08:30:00.000Z",
+              "end": "2026-11-23T10:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-24": {
+          "in": "2026-11-24T00:33:00.000Z",
+          "out": "2026-11-24T13:37:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-24T04:31:00.000Z",
+              "end": "2026-11-24T05:00:00.000Z"
+            },
+            {
+              "start": "2026-11-24T08:31:00.000Z",
+              "end": "2026-11-24T10:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-25": {
+          "in": "2026-11-25T00:34:00.000Z",
+          "out": "2026-11-25T13:38:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-25T04:32:00.000Z",
+              "end": "2026-11-25T05:00:00.000Z"
+            },
+            {
+              "start": "2026-11-25T08:32:00.000Z",
+              "end": "2026-11-25T10:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-26": {
+          "in": "2026-11-25T23:30:00.000Z",
+          "out": "2026-11-26T14:30:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-26T04:30:00.000Z",
+              "end": "2026-11-26T05:30:00.000Z"
+            },
+            {
+              "start": "2026-11-26T09:30:00.000Z",
+              "end": "2026-11-26T10:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        },
+        "2026-11-27": {
+          "in": "2026-11-27T00:30:00.000Z",
+          "out": "2026-11-27T13:31:00.000Z",
+          "breaks": [
+            {
+              "start": "2026-11-27T04:31:00.000Z",
+              "end": "2026-11-27T05:00:00.000Z"
+            },
+            {
+              "start": "2026-11-27T08:31:00.000Z",
+              "end": "2026-11-27T10:30:00.000Z"
+            }
+          ],
+          "note": "",
+          "by": "self"
+        }
+      }
+    },
+    "rules": {
+      "active": "stcw2010",
+      "second": "",
+      "opa90": false,
+      "manila": false,
+      "reduced": false,
+      "custom": {
+        "minRest24": 10,
+        "minRest7d": 77,
+        "maxPeriods": 2,
+        "minLong": 6,
+        "maxInterval": 14,
+        "maxWork24": 14,
+        "maxWork7d": 72
+      }
+    },
+    "settings": {
+      "theme": "light"
+    },
+    "users": [
+      {
+        "id": "us_mwzxl5mtdpqjq",
+        "username": "admin",
+        "name": "Administrator",
+        "role": "admin",
+        "crewId": null,
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.429Z",
+        "lastLogin": "2026-11-28T06:21:29.282Z",
+        "salt": "21533f5e73f7dd986b5d88a0",
+        "hash": "c19accb54b9728d85eca9164d103a4a3790d85528c78ad8405f5ec552bdb451a"
+      },
+      {
+        "id": "us_mwzxl5nw3bw6a",
+        "username": "nv-1040",
+        "name": "ANDERSEN LARS",
+        "role": "crew",
+        "crewId": "cr1",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.468Z",
+        "lastLogin": null,
+        "salt": "3243335b046ac7c1ca1bb154",
+        "hash": "c04234e38808b9c26940122238140c72bfda13f5e0b3c9e266a83cd03777fb48"
+      },
+      {
+        "id": "us_mwzxl5orv6fno",
+        "username": "nv-1047",
+        "name": "KOWALSKI PIOTR",
+        "role": "crew",
+        "crewId": "cr2",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.499Z",
+        "lastLogin": null,
+        "salt": "568f90e9e7db49ea70a558cd",
+        "hash": "dffd7163d5ef9232949cf1ebe56567c9c99bb453e3d1c6c62e920b2cef1595cd"
+      },
+      {
+        "id": "us_mwzxl5pjlh1r3",
+        "username": "nv-1054",
+        "name": "SANTOS MIGUEL REYES",
+        "role": "crew",
+        "crewId": "cr3",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.527Z",
+        "lastLogin": null,
+        "salt": "1a5fe1557e17664fc4663341",
+        "hash": "7873de925e285679c0ae2da7b69e7fec73d584113a080dfc2daba0707bfcf82e"
+      },
+      {
+        "id": "us_mwzxl5qaq5vik",
+        "username": "nv-1061",
+        "name": "DE JESUS ARUN",
+        "role": "crew",
+        "crewId": "cr4",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.554Z",
+        "lastLogin": null,
+        "salt": "06ede42cf5ff8ff795e8db44",
+        "hash": "8f79003dfad1695426c42c51d7015e0eab4ec90d22e0f6c888ee57b2d7f53268"
+      },
+      {
+        "id": "us_mwzxl5r4pj4pa",
+        "username": "nv-1068",
+        "name": "FERNANDO DALOPHINES LAGUAN",
+        "role": "crew",
+        "crewId": "cr5",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.584Z",
+        "lastLogin": null,
+        "salt": "f324b81e1010ad8322977d97",
+        "hash": "9f289e5a8869ffe7cc25c0d0fcbe4614072d97f388a424f9f49ee6b3b0c30077"
+      },
+      {
+        "id": "us_mwzxl5rxgofsd",
+        "username": "nv-1075",
+        "name": "BAUTISTA JOEL",
+        "role": "crew",
+        "crewId": "cr6",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.613Z",
+        "lastLogin": null,
+        "salt": "b2035f5a4aeb7f0c61a1f393",
+        "hash": "efc8cad522638719bd4558283ff4b8b03278e77dd23a28d33f2ba28e39860487"
+      },
+      {
+        "id": "us_mwzxl5svlxwdh",
+        "username": "nv-1082",
+        "name": "PETROV DMITRI",
+        "role": "crew",
+        "crewId": "cr7",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.647Z",
+        "lastLogin": null,
+        "salt": "1ece013904297ce7a73dab21",
+        "hash": "b6396ba3d8ed692d71eb299b63181be221d04a6b026ba324967a4be7de7d051d"
+      },
+      {
+        "id": "us_mwzxl5txo0mmo",
+        "username": "nv-1089",
+        "name": "NAIR RAHUL",
+        "role": "crew",
+        "crewId": "cr8",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.685Z",
+        "lastLogin": null,
+        "salt": "920248e67bbaad385bbd16a5",
+        "hash": "afdf83edfa0d200b5ee7d83744f39969b5048df9dc6d2505c962e1496f033883"
+      },
+      {
+        "id": "us_mwzxl5uhd6x8p",
+        "username": "nv-1096",
+        "name": "MENDOZA CARLO",
+        "role": "crew",
+        "crewId": "cr9",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.705Z",
+        "lastLogin": null,
+        "salt": "6c58d0338cc94875a808d339",
+        "hash": "c4fea00924d77eba94c129084db33444175935af6eddaa8ec9099c15d7aa69c0"
+      },
+      {
+        "id": "us_mwzxl5v9q2ghf",
+        "username": "nv-1103",
+        "name": "DELA CRUZ RAMON",
+        "role": "crew",
+        "crewId": "cr10",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.733Z",
+        "lastLogin": null,
+        "salt": "42997d5972b9884ac5259b8b",
+        "hash": "22c96320df6c249831c1428c830f19a64a967c8bc4e4fb23f462a186f184c95f"
+      },
+      {
+        "id": "us_mwzxl5w2gf060",
+        "username": "nv-1110",
+        "name": "OLSEN ERIK",
+        "role": "crew",
+        "crewId": "cr11",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.762Z",
+        "lastLogin": null,
+        "salt": "1240e242ec2e83e75f6079f6",
+        "hash": "e6e1fa0a2fd8812a117f4566c20e476b204ffa96197544dc7d1fef738195e67b"
+      },
+      {
+        "id": "us_mwzxl5wxil0dz",
+        "username": "nv-1117",
+        "name": "WANJIRU PETER",
+        "role": "crew",
+        "crewId": "cr12",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.793Z",
+        "lastLogin": null,
+        "salt": "b5f14ded31f97c39c3232ce7",
+        "hash": "dad0bce44ce9a3c5492dace2228f182321d5676275b0f308a5ee949123af92cf"
+      },
+      {
+        "id": "us_mwzxl5xqd5tcq",
+        "username": "master",
+        "name": "ANDERSEN LARS",
+        "role": "master",
+        "crewId": "cr1",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.822Z",
+        "lastLogin": null,
+        "salt": "416af990d838fad09d2a3d6b",
+        "hash": "13a4efca45a85198ab77560efe68eb945098723c489db47a7a31fbbf13a88eff",
+        "approver": true
+      },
+      {
+        "id": "us_mwzxl5yj6ni5i",
+        "username": "chiefeng",
+        "name": "PETROV DMITRI",
+        "role": "dept_head",
+        "crewId": "cr7",
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.851Z",
+        "lastLogin": null,
+        "salt": "666ee7122d7cec6f9b5fba56",
+        "hash": "418130836cbd2c1e6217b562ea91579378d14d374b0ca1506e83163cc18e1040",
+        "approver": false
+      },
+      {
+        "id": "us_mwzxl5zdkgit2",
+        "username": "shore",
+        "name": "Shore Superintendent (DPA)",
+        "role": "shore",
+        "crewId": null,
+        "mustChange": false,
+        "active": true,
+        "created": "2026-11-28T04:49:35.881Z",
+        "lastLogin": null,
+        "salt": "4673c110accaeff2b00614df",
+        "hash": "c0bc292739dc6bce2997e5ff9878876ce63da52488fc666031d297f3a5f8aabf",
+        "approver": false
+      }
+    ],
+    "ct": {
+      "devices": [
+        {
+          "id": "dev-brg",
+          "code": "NAV-BRG-01",
+          "location": "BRIDGE",
+          "name": "Navigation Bridge",
+          "manufacturer": "Simulated",
+          "model": "FP-Terminal S1",
+          "serial": "SIM-BRG-0001",
+          "ip": "10.10.20.11",
+          "firmware": "1.4.2",
+          "epoch": 1,
+          "seq": 22,
+          "status": "ONLINE",
+          "driftSec": 1,
+          "lastEvent": "2026-11-27T07:01:00.000Z",
+          "buffer": 0
+        },
+        {
+          "id": "dev-ccr",
+          "code": "NAV-CCR-01",
+          "location": "CCR",
+          "name": "Cargo Control Room",
+          "manufacturer": "Simulated",
+          "model": "FP-Terminal S1",
+          "serial": "SIM-CCR-0001",
+          "ip": "10.10.20.12",
+          "firmware": "1.4.2",
+          "epoch": 1,
+          "seq": 0,
+          "status": "ONLINE",
+          "driftSec": 48,
+          "lastEvent": null,
+          "buffer": 0
+        },
+        {
+          "id": "dev-ecr",
+          "code": "NAV-ECR-01",
+          "location": "ECR",
+          "name": "Engine Control Room",
+          "manufacturer": "Simulated",
+          "model": "FP-Terminal S1",
+          "serial": "SIM-ECR-0001",
+          "ip": "10.10.20.13",
+          "firmware": "1.4.2",
+          "epoch": 1,
+          "seq": 21,
+          "status": "ONLINE",
+          "driftSec": 2,
+          "lastEvent": "2026-11-28T03:31:00.000Z",
+          "buffer": 0
+        }
+      ],
+      "events": [
+        {
+          "eventId": "ev_mwzxl609fru01",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "1",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-25T18:32:00.000Z",
+          "localTime": "2026-11-26T00:02:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.913Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "b9d5519ce7624d63dfd4a258ffc4e37a77701f3ee917cb9faf94d7d1f9635349",
+          "prevRowHash": "GENESIS",
+          "rowHash": "f67a0f6445708e940ca64edaf6dae53959cdcac8b27bffabbf20b8e0f33562e6"
+        },
+        {
+          "eventId": "ev_mwzxl60bov0pj",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "2",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-25T22:36:00.000Z",
+          "localTime": "2026-11-26T04:06:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.915Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "3e0e7d43f1eb47c3179fbcb1d6d18be986092818a910d1fd1dad3548a94acaaa",
+          "prevRowHash": "f67a0f6445708e940ca64edaf6dae53959cdcac8b27bffabbf20b8e0f33562e6",
+          "rowHash": "9ddb81be6af94c4363c0dbf00e11a9be991a4472d76e6f9cd2484f08d17389b3"
+        },
+        {
+          "eventId": "ev_mwzxl60cyiu2b",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "3",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-26T04:27:00.000Z",
+          "localTime": "2026-11-26T09:57:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.916Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "36de6fee40813f206b0a6ece90e84c4120a234f702cb31535923cab7b1cc3f76",
+          "prevRowHash": "9ddb81be6af94c4363c0dbf00e11a9be991a4472d76e6f9cd2484f08d17389b3",
+          "rowHash": "1da6881eaa2f71b6c3bcff354468de85a247cde7b6c74320ceb4c61f34ef2391"
+        },
+        {
+          "eventId": "ev_mwzxl60dlqf52",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "4",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-26T10:33:00.000Z",
+          "localTime": "2026-11-26T16:03:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.917Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "f63f35224b28980f26306ba0e37467250f921f868cd0ec28b75d4528d7fb61b5",
+          "prevRowHash": "1da6881eaa2f71b6c3bcff354468de85a247cde7b6c74320ceb4c61f34ef2391",
+          "rowHash": "4c1d7d2d39e975164726d1a824416ae9736ba56a113f87c384c3cecca6f81f4c"
+        },
+        {
+          "eventId": "ev_mwzxl60fm3b1s",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-ecr",
+          "deviceCode": "NAV-ECR-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "5",
+          "crewExternalId": "NV-1096",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "ECR",
+          "eventUtc": "2026-11-25T22:28:00.000Z",
+          "localTime": "2026-11-26T03:58:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 2,
+          "receivedAt": "2026-11-28T04:49:35.919Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr9",
+          "payloadHash": "f53bab3e42f8b64b9adf6a09f87268250a128573e46cb3840d55e486022da8ed",
+          "prevRowHash": "4c1d7d2d39e975164726d1a824416ae9736ba56a113f87c384c3cecca6f81f4c",
+          "rowHash": "a0e8caa2946191dfe7b4684caae3b9ce5822420f36468ab53da47567912f979b"
+        },
+        {
+          "eventId": "ev_mwzxl60gy57x5",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-ecr",
+          "deviceCode": "NAV-ECR-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "6",
+          "crewExternalId": "NV-1096",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "ECR",
+          "eventUtc": "2026-11-26T03:31:00.000Z",
+          "localTime": "2026-11-26T09:01:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 2,
+          "receivedAt": "2026-11-28T04:49:35.920Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr9",
+          "payloadHash": "77ff17fbaa300574f5253fc5615db358682cec7e17325cd857459de97bb2e82f",
+          "prevRowHash": "a0e8caa2946191dfe7b4684caae3b9ce5822420f36468ab53da47567912f979b",
+          "rowHash": "71d77961c52cf88c691242a10fd876f58977d987b35c75f53b824115482cb7a9"
+        },
+        {
+          "eventId": "ev_mwzxl60hxvvn8",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-ecr",
+          "deviceCode": "NAV-ECR-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "7",
+          "crewExternalId": "NV-1096",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "ECR",
+          "eventUtc": "2026-11-26T10:29:00.000Z",
+          "localTime": "2026-11-26T15:59:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 2,
+          "receivedAt": "2026-11-28T04:49:35.921Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr9",
+          "payloadHash": "38ff7f98da602652a80134d54a55ff130dec2712ba604b28ed6254701c01993c",
+          "prevRowHash": "71d77961c52cf88c691242a10fd876f58977d987b35c75f53b824115482cb7a9",
+          "rowHash": "1658cc64c65237bddc39f99ac8327250257dd03419365b0d407ee70935130545"
+        },
+        {
+          "eventId": "ev_mwzxl60jo6j1j",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-ecr",
+          "deviceCode": "NAV-ECR-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "8",
+          "crewExternalId": "NV-1096",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "ECR",
+          "eventUtc": "2026-11-26T14:34:00.000Z",
+          "localTime": "2026-11-26T20:04:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 2,
+          "receivedAt": "2026-11-28T04:49:35.923Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr9",
+          "payloadHash": "a3cf6b9a76679864ea57cd987563ac10b3b19eee50f3557fab70532029970fa5",
+          "prevRowHash": "1658cc64c65237bddc39f99ac8327250257dd03419365b0d407ee70935130545",
+          "rowHash": "a444582d74363205bf263da19a05f3622c7b45b552cb602e5127d12b4c40bfe4"
+        },
+        {
+          "eventId": "ev_mwzxl60lbz5uq",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "9",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-26T18:32:00.000Z",
+          "localTime": "2026-11-27T00:02:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.925Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "26a6dcc3246b2c396bcee1c259d22dae63637ad400f12f4ea2b934dcbfcaf532",
+          "prevRowHash": "a444582d74363205bf263da19a05f3622c7b45b552cb602e5127d12b4c40bfe4",
+          "rowHash": "12654231f168a89a994d35189e6b82c8158b2e8f67b24bac67a557cdeb679b5f"
+        },
+        {
+          "eventId": "ev_mwzxl60mxt35j",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "10",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-26T22:36:00.000Z",
+          "localTime": "2026-11-27T04:06:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.926Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "dd93ba5778e341322a98628533d6cdc50fbb3e7fd5a89ef0c3f9d6f38f2fa4ab",
+          "prevRowHash": "12654231f168a89a994d35189e6b82c8158b2e8f67b24bac67a557cdeb679b5f",
+          "rowHash": "694d8452605f658bf41d9c03920fbb2b54388be4a2e69906be050bed548a3c1b"
+        },
+        {
+          "eventId": "ev_mwzxl60n7e6p5",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "11",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-27T04:27:00.000Z",
+          "localTime": "2026-11-27T09:57:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.927Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "c0c97ad464b1e6b24e46043d90d31dd3ec5695c1189d43679ef9ea22ada15f21",
+          "prevRowHash": "694d8452605f658bf41d9c03920fbb2b54388be4a2e69906be050bed548a3c1b",
+          "rowHash": "6204a81cb7118415c28fd5979ec3ef4bdf2e94d7bd5e11efb82198515dd26e20"
+        },
+        {
+          "eventId": "ev_mwzxl60o5cz9s",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "12",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-27T10:33:00.000Z",
+          "localTime": "2026-11-27T16:03:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.928Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "21e13f484ae7df714171f85630d5851c35733893e40248e5db798ee67f4cae69",
+          "prevRowHash": "6204a81cb7118415c28fd5979ec3ef4bdf2e94d7bd5e11efb82198515dd26e20",
+          "rowHash": "267dde042ef26ec6db7cf8fbb243fdf8a73efe79d9cb3353903047017d75ebe9"
+        },
+        {
+          "eventId": "ev_mwzxl60pjq9tp",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-ecr",
+          "deviceCode": "NAV-ECR-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "13",
+          "crewExternalId": "NV-1096",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "ECR",
+          "eventUtc": "2026-11-26T22:28:00.000Z",
+          "localTime": "2026-11-27T03:58:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 2,
+          "receivedAt": "2026-11-28T04:49:35.929Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr9",
+          "payloadHash": "18591c0690d0e1001d71fd5b066c3da3c12563d16a5265b2cef03a00b898de10",
+          "prevRowHash": "267dde042ef26ec6db7cf8fbb243fdf8a73efe79d9cb3353903047017d75ebe9",
+          "rowHash": "2c9c5369c9ec7fa34b1647cec5709643af1ee2580ebbe7cd8383dcf668ee2124"
+        },
+        {
+          "eventId": "ev_mwzxl60q6eext",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-ecr",
+          "deviceCode": "NAV-ECR-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "14",
+          "crewExternalId": "NV-1096",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "ECR",
+          "eventUtc": "2026-11-27T03:31:00.000Z",
+          "localTime": "2026-11-27T09:01:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 2,
+          "receivedAt": "2026-11-28T04:49:35.930Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr9",
+          "payloadHash": "dfa649fba150d85c087e164cc1932af35429f8239c29bbe89b35e2f1dbf447a7",
+          "prevRowHash": "2c9c5369c9ec7fa34b1647cec5709643af1ee2580ebbe7cd8383dcf668ee2124",
+          "rowHash": "466f7f7014d5df421bc463a77ad167127f0ecb64813382e36aacb50c95315cd7"
+        },
+        {
+          "eventId": "ev_mwzxl60sn5z73",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-ecr",
+          "deviceCode": "NAV-ECR-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "15",
+          "crewExternalId": "NV-1096",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "ECR",
+          "eventUtc": "2026-11-27T10:29:00.000Z",
+          "localTime": "2026-11-27T15:59:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 2,
+          "receivedAt": "2026-11-28T04:49:35.932Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr9",
+          "payloadHash": "ffecab3349f0066ad12e5ef6e5ff294cfcc49e390e982eb703494c25e642bab0",
+          "prevRowHash": "466f7f7014d5df421bc463a77ad167127f0ecb64813382e36aacb50c95315cd7",
+          "rowHash": "dbc0849577366ab4c4b70380d725924d17f17fc4fd7308d7638419257e00de88"
+        },
+        {
+          "eventId": "ev_mwzxl60sdvin1",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-ecr",
+          "deviceCode": "NAV-ECR-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "16",
+          "crewExternalId": "NV-1096",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "ECR",
+          "eventUtc": "2026-11-27T14:34:00.000Z",
+          "localTime": "2026-11-27T20:04:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 2,
+          "receivedAt": "2026-11-28T04:49:35.932Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr9",
+          "payloadHash": "890fe9fc0cde33a0544e26558a9af1337739bc4f9bc30e9a902bf2220e7535ad",
+          "prevRowHash": "dbc0849577366ab4c4b70380d725924d17f17fc4fd7308d7638419257e00de88",
+          "rowHash": "443ce4bbebcb88d92f35719f619f0aab89b371a932cb328a701474cd88e0ec4b"
+        },
+        {
+          "eventId": "ev_mwzxl60ttifrz",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "17",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-27T18:32:00.000Z",
+          "localTime": "2026-11-28T00:02:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.933Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "f68c538e051761a49a8fb52e2d0a7bc3f50b340d396136ac81fb856033516f3b",
+          "prevRowHash": "443ce4bbebcb88d92f35719f619f0aab89b371a932cb328a701474cd88e0ec4b",
+          "rowHash": "ccd15f82609935939cad74706bd78ef974d3bcedf971526a5cc53c5f80b310c6"
+        },
+        {
+          "eventId": "ev_mwzxl60vm8pgz",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "18",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-27T22:36:00.000Z",
+          "localTime": "2026-11-28T04:06:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.935Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "0732098db7f2918814e016e5c948eb473ff87be5f0b4af534158a16a1b234d0a",
+          "prevRowHash": "ccd15f82609935939cad74706bd78ef974d3bcedf971526a5cc53c5f80b310c6",
+          "rowHash": "4ee8c5e3a316b447fc64187161556f05f825628c2d1a82756ea37b8f8f996973"
+        },
+        {
+          "eventId": "ev_mwzxl60wmwz8x",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "19",
+          "crewExternalId": "NV-1075",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-28T04:27:00.000Z",
+          "localTime": "2026-11-28T09:57:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.936Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr6",
+          "payloadHash": "2edfd383212e4e5c163053847eabea9ca30aced5ba4e10e59a0412aa0fc9e7f2",
+          "prevRowHash": "4ee8c5e3a316b447fc64187161556f05f825628c2d1a82756ea37b8f8f996973",
+          "rowHash": "b06640f73d1b3559ca6449a5332c2c3445ba8a8941cb2221fada8da730877dbb"
+        },
+        {
+          "eventId": "ev_mwzxl60w0ahzx",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-ecr",
+          "deviceCode": "NAV-ECR-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "20",
+          "crewExternalId": "NV-1096",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_START",
+          "location": "ECR",
+          "eventUtc": "2026-11-27T22:28:00.000Z",
+          "localTime": "2026-11-28T03:58:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 2,
+          "receivedAt": "2026-11-28T04:49:35.936Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr9",
+          "payloadHash": "2f38dfae0f1b85cc30338dd8aafba080961e1167408bc2470ea8c178dbe452a0",
+          "prevRowHash": "b06640f73d1b3559ca6449a5332c2c3445ba8a8941cb2221fada8da730877dbb",
+          "rowHash": "c9c9dc3f9d71c7e303e11dabe2d8bde0bd1f16bc54213a642a798a9a0249b064"
+        },
+        {
+          "eventId": "ev_mwzxl60yj6h0x",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-ecr",
+          "deviceCode": "NAV-ECR-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "21",
+          "crewExternalId": "NV-1096",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "ECR",
+          "eventUtc": "2026-11-28T03:31:00.000Z",
+          "localTime": "2026-11-28T09:01:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 2,
+          "receivedAt": "2026-11-28T04:49:35.938Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr9",
+          "payloadHash": "10a2809640a1b4f9cebd95beff4aa2cd78fa70ed29b7bd768c72418473356366",
+          "prevRowHash": "c9c9dc3f9d71c7e303e11dabe2d8bde0bd1f16bc54213a642a798a9a0249b064",
+          "rowHash": "d60d20341f3901f3469f930b1dc1db64fe7da9022848e0894d73b4570dd8bc80"
+        },
+        {
+          "eventId": "ev_mwzxl60zzuvi6",
+          "vesselId": "IMO9734512",
+          "deviceId": "dev-brg",
+          "deviceCode": "NAV-BRG-01",
+          "deviceEpoch": 1,
+          "deviceEventKey": "22",
+          "crewExternalId": "NV-1061",
+          "credentialType": "FINGERPRINT",
+          "declaredIntent": "WORK_END",
+          "location": "BRIDGE",
+          "eventUtc": "2026-11-27T07:01:00.000Z",
+          "localTime": "2026-11-27T12:31:00",
+          "utcOffsetMinutes": 330,
+          "authResult": "SUCCESS",
+          "rawEventType": "FINGERPRINT_VERIFY",
+          "clockDriftSeconds": 1,
+          "receivedAt": "2026-11-28T04:49:35.939Z",
+          "gatewayVersion": "1.1.0-sim",
+          "crewId": "cr4",
+          "payloadHash": "195c1781be040dc84d67ca5a67192827beba3fabdf6ebfd7530aaf4a498d6225",
+          "prevRowHash": "d60d20341f3901f3469f930b1dc1db64fe7da9022848e0894d73b4570dd8bc80",
+          "rowHash": "e6010362226cc50e68744fbd78f0abbd3357f99b2d36de76424edab5c054b563"
+        }
+      ],
+      "dupReceipts": [],
+      "manual": [
+        {
+          "id": "me_mwzxl6129tb8v",
+          "ref": "ME-2026-0001",
+          "crewId": "cr3",
+          "kind": "WORK",
+          "start": "2026-11-27T11:30:00.000Z",
+          "end": "2026-11-27T12:30:00.000Z",
+          "reason": "Pilot embarkation — terminal not used at the gangway",
+          "status": "PENDING",
+          "requestedBy": "admin",
+          "requestedAt": "2026-11-28T04:49:35.942Z"
+        }
+      ],
+      "ops": [
+        {
+          "id": "op_mwzxl6114dg5b",
+          "type": "DRILL",
+          "start": "2026-11-25T03:00:00.000Z",
+          "end": "2026-11-25T04:00:00.000Z",
+          "description": "Fire and abandon-ship drill (SOLAS III/19)",
+          "participants": [
+            {
+              "crewId": "cr1"
+            },
+            {
+              "crewId": "cr2"
+            },
+            {
+              "crewId": "cr3"
+            },
+            {
+              "crewId": "cr4"
+            },
+            {
+              "crewId": "cr5"
+            },
+            {
+              "crewId": "cr6"
+            },
+            {
+              "crewId": "cr7"
+            },
+            {
+              "crewId": "cr8"
+            },
+            {
+              "crewId": "cr9"
+            },
+            {
+              "crewId": "cr10"
+            }
+          ],
+          "by": "system",
+          "at": "2026-11-28T04:49:35.941Z"
+        }
+      ],
+      "onCall": [
+        {
+          "id": "oc_mwzxl611gzjdy",
+          "crewId": "cr8",
+          "start": "2026-11-27T11:30:00.000Z",
+          "end": "2026-11-28T01:30:00.000Z",
+          "note": "UMS duty engineer",
+          "by": "system",
+          "at": "2026-11-28T04:49:35.941Z"
+        }
+      ],
+      "callOuts": [
+        {
+          "id": "co_mwzxl611xfqi0",
+          "crewId": "cr8",
+          "start": "2026-11-27T20:30:00.000Z",
+          "end": "2026-11-27T21:30:00.000Z",
+          "reason": "Bilge high-level alarm",
+          "by": "system",
+          "at": "2026-11-28T04:49:35.941Z",
+          "obligationId": "ob_mwzxl611p2x67"
+        }
+      ],
+      "clock": [],
+      "suspensions": [],
+      "exceptions": [],
+      "corrections": [],
+      "ncs": [
+        {
+          "id": "nc_mx00vc7wuxd8g",
+          "ref": "NC-2026-0001",
+          "key": "cr4|STCW_REST|REST_SPLIT_COUNT|29919990",
+          "crewId": "cr4",
+          "ruleSet": "STCW_REST",
+          "profile": "STCW",
+          "code": "REST_SPLIT_COUNT",
+          "start": "2026-11-20T18:30:00.000Z",
+          "end": "2026-11-21T10:30:00.000Z",
+          "measured": 4,
+          "threshold": 2,
+          "text": "STCW: Rest divided into 4 periods in 24 hrs (max 2)",
+          "status": "OPEN",
+          "suspensionRef": null,
+          "exceptionRef": null,
+          "detectedAt": "2026-11-28T06:21:29.372Z",
+          "actions": [],
+          "originType": "ACTUAL",
+          "runId": "run_mx00vc5zljez8",
+          "ruleVersion": "f3d51b782a6b",
+          "obligationId": "ob_mx00vc7xu5kox"
+        },
+        {
+          "id": "nc_mx00vc7xb2ach",
+          "ref": "NC-2026-0002",
+          "key": "cr4|STCW_REST|REST_SPLIT_COUNT|29926530",
+          "crewId": "cr4",
+          "ruleSet": "STCW_REST",
+          "profile": "STCW",
+          "code": "REST_SPLIT_COUNT",
+          "start": "2026-11-25T07:30:00.000Z",
+          "end": "2026-11-26T07:30:00.000Z",
+          "measured": 3,
+          "threshold": 2,
+          "text": "STCW: Rest divided into 3 periods in 24 hrs (max 2)",
+          "status": "OPEN",
+          "suspensionRef": null,
+          "exceptionRef": null,
+          "detectedAt": "2026-11-28T06:21:29.373Z",
+          "actions": [],
+          "originType": "ACTUAL",
+          "runId": "run_mx00vc5zljez8",
+          "ruleVersion": "f3d51b782a6b",
+          "obligationId": "ob_mx00vc7xrr8ky"
+        },
+        {
+          "id": "nc_mx00vc8grvlh9",
+          "ref": "NC-2026-0003",
+          "key": "cr6|STCW_REST|REST_SPLIT_COUNT|29924910",
+          "crewId": "cr6",
+          "ruleSet": "STCW_REST",
+          "profile": "STCW",
+          "code": "REST_SPLIT_COUNT",
+          "start": "2026-11-24T04:30:00.000Z",
+          "end": "2026-11-25T02:30:00.000Z",
+          "measured": 3,
+          "threshold": 2,
+          "text": "STCW: Rest divided into 3 periods in 24 hrs (max 2)",
+          "status": "OPEN",
+          "suspensionRef": null,
+          "exceptionRef": null,
+          "detectedAt": "2026-11-28T06:21:29.392Z",
+          "actions": [],
+          "originType": "ACTUAL",
+          "runId": "run_mx00vc5zljez8",
+          "ruleVersion": "f3d51b782a6b",
+          "obligationId": "ob_mx00vc8g1pug4"
+        },
+        {
+          "id": "nc_mx00vc8g47hcm",
+          "ref": "NC-2026-0004",
+          "key": "cr6|STCW_REST|REST_SPLIT_COUNT|29926260",
+          "crewId": "cr6",
+          "ruleSet": "STCW_REST",
+          "profile": "STCW",
+          "code": "REST_SPLIT_COUNT",
+          "start": "2026-11-25T03:00:00.000Z",
+          "end": "2026-11-25T04:30:00.000Z",
+          "measured": 3,
+          "threshold": 2,
+          "text": "STCW: Rest divided into 3 periods in 24 hrs (max 2)",
+          "status": "OPEN",
+          "suspensionRef": null,
+          "exceptionRef": null,
+          "detectedAt": "2026-11-28T06:21:29.392Z",
+          "actions": [],
+          "originType": "ACTUAL",
+          "runId": "run_mx00vc5zljez8",
+          "ruleVersion": "f3d51b782a6b",
+          "obligationId": "ob_mx00vc8hlikkt"
+        }
+      ],
+      "obligations": [
+        {
+          "id": "ob_mwzxl611p2x67",
+          "ref": "OB-2026-0001",
+          "type": "CALLOUT_COMP_REST",
+          "crewId": "cr8",
+          "sourceRef": "co_mwzxl611xfqi0",
+          "ncId": null,
+          "minutes": 60,
+          "note": "Call-out 02:00–03:00: Bilge high-level alarm",
+          "status": "OPEN",
+          "createdAt": "2026-11-28T04:49:35.941Z",
+          "due": "2026-11-30T04:49:00.000Z",
+          "planId": null
+        },
+        {
+          "id": "ob_mx00vc7xu5kox",
+          "ref": "OB-2026-0002",
+          "type": "NC_CORRECTIVE_ACTION",
+          "crewId": "cr4",
+          "sourceRef": "NC-2026-0001",
+          "ncId": "nc_mx00vc7wuxd8g",
+          "minutes": null,
+          "note": "STCW: Rest divided into 4 periods in 24 hrs (max 2)",
+          "status": "OPEN",
+          "createdAt": "2026-11-28T06:21:29.373Z",
+          "due": "2026-11-30T06:21:00.000Z",
+          "planId": null
+        },
+        {
+          "id": "ob_mx00vc7xrr8ky",
+          "ref": "OB-2026-0003",
+          "type": "NC_CORRECTIVE_ACTION",
+          "crewId": "cr4",
+          "sourceRef": "NC-2026-0002",
+          "ncId": "nc_mx00vc7xb2ach",
+          "minutes": null,
+          "note": "STCW: Rest divided into 3 periods in 24 hrs (max 2)",
+          "status": "OPEN",
+          "createdAt": "2026-11-28T06:21:29.373Z",
+          "due": "2026-11-30T06:21:00.000Z",
+          "planId": null
+        },
+        {
+          "id": "ob_mx00vc8g1pug4",
+          "ref": "OB-2026-0004",
+          "type": "NC_CORRECTIVE_ACTION",
+          "crewId": "cr6",
+          "sourceRef": "NC-2026-0003",
+          "ncId": "nc_mx00vc8grvlh9",
+          "minutes": null,
+          "note": "STCW: Rest divided into 3 periods in 24 hrs (max 2)",
+          "status": "OPEN",
+          "createdAt": "2026-11-28T06:21:29.392Z",
+          "due": "2026-11-30T06:21:00.000Z",
+          "planId": null
+        },
+        {
+          "id": "ob_mx00vc8hlikkt",
+          "ref": "OB-2026-0005",
+          "type": "NC_CORRECTIVE_ACTION",
+          "crewId": "cr6",
+          "sourceRef": "NC-2026-0004",
+          "ncId": "nc_mx00vc8g47hcm",
+          "minutes": null,
+          "note": "STCW: Rest divided into 3 periods in 24 hrs (max 2)",
+          "status": "OPEN",
+          "createdAt": "2026-11-28T06:21:29.393Z",
+          "due": "2026-11-30T06:21:00.000Z",
+          "planId": null
+        }
+      ],
+      "restPlans": [],
+      "alerts": [
+        {
+          "id": "al_mwzxl610cja4j",
+          "key": "AMB|ev_mwzxl60zzuvi6",
+          "severity": "DATA_QUALITY",
+          "crewId": "cr4",
+          "ruleSet": "",
+          "msg": "Ambiguous scan at NAV-BRG-01 (missing start) — supervisor review required",
+          "recommended": "",
+          "at": "2026-11-28T04:49:35.940Z",
+          "ack": null
+        },
+        {
+          "id": "al_mx00vc7xcjgim",
+          "key": "NC|cr4|STCW_REST|REST_SPLIT_COUNT|29919990",
+          "severity": "ACTUAL_NC",
+          "crewId": "cr4",
+          "ruleSet": "STCW_REST",
+          "msg": "DE JESUS ARUN: STCW: Rest divided into 4 periods in 24 hrs (max 2)",
+          "recommended": "Record corrective action and plan compensatory rest",
+          "at": "2026-11-28T06:21:29.373Z",
+          "ack": null
+        },
+        {
+          "id": "al_mx00vc7xlzi1x",
+          "key": "NC|cr4|STCW_REST|REST_SPLIT_COUNT|29926530",
+          "severity": "ACTUAL_NC",
+          "crewId": "cr4",
+          "ruleSet": "STCW_REST",
+          "msg": "DE JESUS ARUN: STCW: Rest divided into 3 periods in 24 hrs (max 2)",
+          "recommended": "Record corrective action and plan compensatory rest",
+          "at": "2026-11-28T06:21:29.373Z",
+          "ack": null
+        },
+        {
+          "id": "al_mx00vc8g8jnwc",
+          "key": "NC|cr6|STCW_REST|REST_SPLIT_COUNT|29924910",
+          "severity": "ACTUAL_NC",
+          "crewId": "cr6",
+          "ruleSet": "STCW_REST",
+          "msg": "BAUTISTA JOEL: STCW: Rest divided into 3 periods in 24 hrs (max 2)",
+          "recommended": "Record corrective action and plan compensatory rest",
+          "at": "2026-11-28T06:21:29.392Z",
+          "ack": null
+        },
+        {
+          "id": "al_mx00vc8h74h0s",
+          "key": "NC|cr6|STCW_REST|REST_SPLIT_COUNT|29926260",
+          "severity": "ACTUAL_NC",
+          "crewId": "cr6",
+          "ruleSet": "STCW_REST",
+          "msg": "BAUTISTA JOEL: STCW: Rest divided into 3 periods in 24 hrs (max 2)",
+          "recommended": "Record corrective action and plan compensatory rest",
+          "at": "2026-11-28T06:21:29.393Z",
+          "ack": null
+        }
+      ],
+      "outbox": [
+        {
+          "id": "em_mx00vc7x3b38v",
+          "alertId": "al_mx00vc7xcjgim",
+          "to": "master@navium-spirit.vessel",
+          "subject": "[MV NAVIUM SPIRIT] ACTUAL NC — DE JESUS ARUN",
+          "queuedAt": "2026-11-28T06:21:29.373Z",
+          "status": "SENT",
+          "attempts": 1,
+          "sentAt": "2026-11-28T06:21:29.430Z",
+          "error": ""
+        },
+        {
+          "id": "em_mx00vc7xbv4h9",
+          "alertId": "al_mx00vc7xcjgim",
+          "to": "dpa@navium.shore",
+          "subject": "[MV NAVIUM SPIRIT] ACTUAL NC — DE JESUS ARUN",
+          "queuedAt": "2026-11-28T06:21:29.373Z",
+          "status": "SENT",
+          "attempts": 1,
+          "sentAt": "2026-11-28T06:21:29.430Z",
+          "error": ""
+        },
+        {
+          "id": "em_mx00vc7x9rmv1",
+          "alertId": "al_mx00vc7xlzi1x",
+          "to": "master@navium-spirit.vessel",
+          "subject": "[MV NAVIUM SPIRIT] ACTUAL NC — DE JESUS ARUN",
+          "queuedAt": "2026-11-28T06:21:29.373Z",
+          "status": "SENT",
+          "attempts": 1,
+          "sentAt": "2026-11-28T06:21:29.430Z",
+          "error": ""
+        },
+        {
+          "id": "em_mx00vc7xsqed5",
+          "alertId": "al_mx00vc7xlzi1x",
+          "to": "dpa@navium.shore",
+          "subject": "[MV NAVIUM SPIRIT] ACTUAL NC — DE JESUS ARUN",
+          "queuedAt": "2026-11-28T06:21:29.373Z",
+          "status": "SENT",
+          "attempts": 1,
+          "sentAt": "2026-11-28T06:21:29.430Z",
+          "error": ""
+        },
+        {
+          "id": "em_mx00vc8gy7npf",
+          "alertId": "al_mx00vc8g8jnwc",
+          "to": "master@navium-spirit.vessel",
+          "subject": "[MV NAVIUM SPIRIT] ACTUAL NC — BAUTISTA JOEL",
+          "queuedAt": "2026-11-28T06:21:29.392Z",
+          "status": "SENT",
+          "attempts": 1,
+          "sentAt": "2026-11-28T06:21:29.430Z",
+          "error": ""
+        },
+        {
+          "id": "em_mx00vc8glixed",
+          "alertId": "al_mx00vc8g8jnwc",
+          "to": "dpa@navium.shore",
+          "subject": "[MV NAVIUM SPIRIT] ACTUAL NC — BAUTISTA JOEL",
+          "queuedAt": "2026-11-28T06:21:29.392Z",
+          "status": "SENT",
+          "attempts": 1,
+          "sentAt": "2026-11-28T06:21:29.430Z",
+          "error": ""
+        },
+        {
+          "id": "em_mx00vc8h9dc5q",
+          "alertId": "al_mx00vc8h74h0s",
+          "to": "master@navium-spirit.vessel",
+          "subject": "[MV NAVIUM SPIRIT] ACTUAL NC — BAUTISTA JOEL",
+          "queuedAt": "2026-11-28T06:21:29.393Z",
+          "status": "SENT",
+          "attempts": 1,
+          "sentAt": "2026-11-28T06:21:29.430Z",
+          "error": ""
+        },
+        {
+          "id": "em_mx00vc8h1bx2n",
+          "alertId": "al_mx00vc8h74h0s",
+          "to": "dpa@navium.shore",
+          "subject": "[MV NAVIUM SPIRIT] ACTUAL NC — BAUTISTA JOEL",
+          "queuedAt": "2026-11-28T06:21:29.393Z",
+          "status": "SENT",
+          "attempts": 1,
+          "sentAt": "2026-11-28T06:21:29.430Z",
+          "error": ""
+        }
+      ],
+      "audit": [
+        {
+          "seq": 1,
+          "at": "2026-11-28T04:49:35.914Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60aeqko4",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl609fru01",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "GENESIS",
+          "hash": "cd5330caa9952411c475593cfad63a47d394471bab3946445f7c5556c4f4e5e0"
+        },
+        {
+          "seq": 2,
+          "at": "2026-11-28T04:49:35.916Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60cjxjui",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60bov0pj",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "cd5330caa9952411c475593cfad63a47d394471bab3946445f7c5556c4f4e5e0",
+          "hash": "f393f613930c2556a76547566c1d0f402563177e64afb9d1244325892bc9aa2c"
+        },
+        {
+          "seq": 3,
+          "at": "2026-11-28T04:49:35.917Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60dvl8ti",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60cyiu2b",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "f393f613930c2556a76547566c1d0f402563177e64afb9d1244325892bc9aa2c",
+          "hash": "1244317266cdaea9b188d0bcabdcc819e1cf5121629d590ac9254a046fd6aba7"
+        },
+        {
+          "seq": 4,
+          "at": "2026-11-28T04:49:35.918Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60ecwyjh",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60dlqf52",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "1244317266cdaea9b188d0bcabdcc819e1cf5121629d590ac9254a046fd6aba7",
+          "hash": "2072900e0a21b90d555fedc71c484a1deda14b6f07f99e4547aa1d94e853b018"
+        },
+        {
+          "seq": 5,
+          "at": "2026-11-28T04:49:35.920Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60gwm7ez",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60fm3b1s",
+          "meta": {
+            "device": "NAV-ECR-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "2072900e0a21b90d555fedc71c484a1deda14b6f07f99e4547aa1d94e853b018",
+          "hash": "35a9e96bffb2da161464904161fd01982280775ee0604163a1449f6f1ed6b2b8"
+        },
+        {
+          "seq": 6,
+          "at": "2026-11-28T04:49:35.921Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60hxpyg9",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60gy57x5",
+          "meta": {
+            "device": "NAV-ECR-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "35a9e96bffb2da161464904161fd01982280775ee0604163a1449f6f1ed6b2b8",
+          "hash": "7ff0b0793d6e34709db563ec7c267ba490ca29d1fc91f484eb3d698b2422b5bf"
+        },
+        {
+          "seq": 7,
+          "at": "2026-11-28T04:49:35.922Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60i4u64s",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60hxvvn8",
+          "meta": {
+            "device": "NAV-ECR-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "7ff0b0793d6e34709db563ec7c267ba490ca29d1fc91f484eb3d698b2422b5bf",
+          "hash": "f33e03dffe1e28acfd93cf22543972bd1460ed59b4fc06de7a69bb704c2699ad"
+        },
+        {
+          "seq": 8,
+          "at": "2026-11-28T04:49:35.923Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60jnoyu1",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60jo6j1j",
+          "meta": {
+            "device": "NAV-ECR-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "f33e03dffe1e28acfd93cf22543972bd1460ed59b4fc06de7a69bb704c2699ad",
+          "hash": "caa4bbb2fead1f59595131f1f7314de31b1fb0814703313f2c32ec80ec98705f"
+        },
+        {
+          "seq": 9,
+          "at": "2026-11-28T04:49:35.925Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60l90wdd",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60lbz5uq",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "caa4bbb2fead1f59595131f1f7314de31b1fb0814703313f2c32ec80ec98705f",
+          "hash": "550eee550379d76d04535dd680dea0c1bd60da7b1456c6a0479dede7d425e534"
+        },
+        {
+          "seq": 10,
+          "at": "2026-11-28T04:49:35.926Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60motbz5",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60mxt35j",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "550eee550379d76d04535dd680dea0c1bd60da7b1456c6a0479dede7d425e534",
+          "hash": "4b35a1f0c0b3ef23338606fb01192b6d322561214de228ec14d00934e39c144b"
+        },
+        {
+          "seq": 11,
+          "at": "2026-11-28T04:49:35.928Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60o7xje6",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60n7e6p5",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "4b35a1f0c0b3ef23338606fb01192b6d322561214de228ec14d00934e39c144b",
+          "hash": "7e6e48e86aa364ac2c2da011c8e514807e2a16404a3c25b890693379251d7fe9"
+        },
+        {
+          "seq": 12,
+          "at": "2026-11-28T04:49:35.929Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60pren76",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60o5cz9s",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "7e6e48e86aa364ac2c2da011c8e514807e2a16404a3c25b890693379251d7fe9",
+          "hash": "bbdf2b51b20efd950434c1dbc902e8e92ad829c86ff478ee8e524cfdcf15539a"
+        },
+        {
+          "seq": 13,
+          "at": "2026-11-28T04:49:35.930Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60qleef6",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60pjq9tp",
+          "meta": {
+            "device": "NAV-ECR-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "bbdf2b51b20efd950434c1dbc902e8e92ad829c86ff478ee8e524cfdcf15539a",
+          "hash": "544960c62c5e4f43e9b69d6201f70ea0f788be2358731e347b7d9673c945cf9f"
+        },
+        {
+          "seq": 14,
+          "at": "2026-11-28T04:49:35.931Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60rve245",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60q6eext",
+          "meta": {
+            "device": "NAV-ECR-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "544960c62c5e4f43e9b69d6201f70ea0f788be2358731e347b7d9673c945cf9f",
+          "hash": "02104968fea196333aec6067353ef2a6b7421c8d360b8ae846b946b0f47bcea6"
+        },
+        {
+          "seq": 15,
+          "at": "2026-11-28T04:49:35.932Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60spt5p7",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60sn5z73",
+          "meta": {
+            "device": "NAV-ECR-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "02104968fea196333aec6067353ef2a6b7421c8d360b8ae846b946b0f47bcea6",
+          "hash": "0de9bc526c4cac903800996534f89a5fe6da65d88d1b3c01bb996431949c0c85"
+        },
+        {
+          "seq": 16,
+          "at": "2026-11-28T04:49:35.933Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60tiasej",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60sdvin1",
+          "meta": {
+            "device": "NAV-ECR-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "0de9bc526c4cac903800996534f89a5fe6da65d88d1b3c01bb996431949c0c85",
+          "hash": "1cf74c38301497a8b724b1d6e61cfc401332b6d5cdfb78b2fba77d2bb35623aa"
+        },
+        {
+          "seq": 17,
+          "at": "2026-11-28T04:49:35.934Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60uud20u",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60ttifrz",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "1cf74c38301497a8b724b1d6e61cfc401332b6d5cdfb78b2fba77d2bb35623aa",
+          "hash": "9303e7c93d14847e3356c612fd6e1a77a0e8934ae880a7ca46e6264813df7564"
+        },
+        {
+          "seq": 18,
+          "at": "2026-11-28T04:49:35.935Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60v9c8cu",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60vm8pgz",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "9303e7c93d14847e3356c612fd6e1a77a0e8934ae880a7ca46e6264813df7564",
+          "hash": "1a77737015a7c132b64e3161bed71df7c223b6030ca3c5cdb4b31ef4acb35de0"
+        },
+        {
+          "seq": 19,
+          "at": "2026-11-28T04:49:35.936Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60wspqxk",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60wmwz8x",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "1a77737015a7c132b64e3161bed71df7c223b6030ca3c5cdb4b31ef4acb35de0",
+          "hash": "09708be0e3433b3f3c028aae570af1700004edc599e2d3d874bd1b61f671f409"
+        },
+        {
+          "seq": 20,
+          "at": "2026-11-28T04:49:35.937Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60xuoede",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60w0ahzx",
+          "meta": {
+            "device": "NAV-ECR-01",
+            "intent": "WORK_START",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "09708be0e3433b3f3c028aae570af1700004edc599e2d3d874bd1b61f671f409",
+          "hash": "92a9f46a41d0e1b43e0cea285d487229dc3820c78eb4bbd8c9d8da8505581218"
+        },
+        {
+          "seq": 21,
+          "at": "2026-11-28T04:49:35.938Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl60y77grm",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60yj6h0x",
+          "meta": {
+            "device": "NAV-ECR-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "92a9f46a41d0e1b43e0cea285d487229dc3820c78eb4bbd8c9d8da8505581218",
+          "hash": "f387a44565563e53e7be5ee556f2d3136d4c14d9078e20ecf0aa4a6cc7ec1d6d"
+        },
+        {
+          "seq": 22,
+          "at": "2026-11-28T04:49:35.940Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl610au6sd",
+          "actor": "system",
+          "action": "EVENT_RECEIVED",
+          "entity": "biometric_events",
+          "entityId": "ev_mwzxl60zzuvi6",
+          "meta": {
+            "device": "NAV-BRG-01",
+            "intent": "WORK_END",
+            "credential": "FINGERPRINT"
+          },
+          "prev": "f387a44565563e53e7be5ee556f2d3136d4c14d9078e20ecf0aa4a6cc7ec1d6d",
+          "hash": "bf915bf7d53d05bbd863a182285689d9b993bd0198aa8187ab3b1fb47ad49c8d"
+        },
+        {
+          "seq": 23,
+          "at": "2026-11-28T04:49:35.940Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl610by7eb",
+          "actor": "system",
+          "action": "EVENT_INTERPRETED",
+          "entity": "event_processing",
+          "entityId": "ev_mwzxl60zzuvi6",
+          "meta": {
+            "from": null,
+            "to": null,
+            "state": "AMBIGUOUS"
+          },
+          "prev": "bf915bf7d53d05bbd863a182285689d9b993bd0198aa8187ab3b1fb47ad49c8d",
+          "hash": "9dfabbcf05b19fd6a0495e55a8e09dcc4b351e9356dc48adc8000cda14983cc4"
+        },
+        {
+          "seq": 24,
+          "at": "2026-11-28T04:49:35.941Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl61159yr9",
+          "actor": "system",
+          "action": "DRILL_RECORDED",
+          "entity": "operations",
+          "entityId": "",
+          "meta": {
+            "participants": 10,
+            "demo": true
+          },
+          "prev": "9dfabbcf05b19fd6a0495e55a8e09dcc4b351e9356dc48adc8000cda14983cc4",
+          "hash": "960e9cdbfc5a044c9462f1328bc1041932ef6aa2e57b7bf05a060d3d77f6b8b6"
+        },
+        {
+          "seq": 25,
+          "at": "2026-11-28T04:49:35.942Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl612nf2ht",
+          "actor": "system",
+          "action": "OBLIGATION_CREATED",
+          "entity": "obligations",
+          "entityId": "ob_mwzxl611p2x67",
+          "meta": {
+            "ref": "OB-2026-0001",
+            "type": "CALLOUT_COMP_REST",
+            "crewId": "cr8",
+            "sourceRef": "co_mwzxl611xfqi0"
+          },
+          "prev": "960e9cdbfc5a044c9462f1328bc1041932ef6aa2e57b7bf05a060d3d77f6b8b6",
+          "hash": "d3d7331ba38a3d89b71ef9f9f3fcae70b075186c1eb0e246f86ab2b75f7792b3"
+        },
+        {
+          "seq": 26,
+          "at": "2026-11-28T04:49:35.942Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mwzxl61202kfh",
+          "actor": "system",
+          "action": "DEMO_DATA_CREATED",
+          "entity": "system",
+          "entityId": "",
+          "meta": {},
+          "prev": "d3d7331ba38a3d89b71ef9f9f3fcae70b075186c1eb0e246f86ab2b75f7792b3",
+          "hash": "58956dbb0a7b206febccb79a9ebb5c8c1b849e4d35e7cda4659df8475e6b2bbd"
+        },
+        {
+          "seq": 27,
+          "at": "2026-11-28T06:21:29.372Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mx00vc7w8m073",
+          "actor": "admin",
+          "action": "NC_DETECTED",
+          "entity": "ncs",
+          "entityId": "nc_mx00vc7wuxd8g",
+          "meta": {
+            "ref": "NC-2026-0001",
+            "crewId": "cr4",
+            "rule": "STCW_REST/REST_SPLIT_COUNT"
+          },
+          "prev": "58956dbb0a7b206febccb79a9ebb5c8c1b849e4d35e7cda4659df8475e6b2bbd",
+          "hash": "d8bb02526b24a4f50d50295435f7350c45ebba0ddd871d95e886e934be3b7fe6"
+        },
+        {
+          "seq": 28,
+          "at": "2026-11-28T06:21:29.373Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mx00vc7xl52np",
+          "actor": "admin",
+          "action": "OBLIGATION_CREATED",
+          "entity": "obligations",
+          "entityId": "ob_mx00vc7xu5kox",
+          "meta": {
+            "ref": "OB-2026-0002",
+            "type": "NC_CORRECTIVE_ACTION",
+            "crewId": "cr4",
+            "sourceRef": "NC-2026-0001"
+          },
+          "prev": "d8bb02526b24a4f50d50295435f7350c45ebba0ddd871d95e886e934be3b7fe6",
+          "hash": "4aee659253a3f250970db47d43e69e4250962854a9b98c5c3676825e4ad1bcad"
+        },
+        {
+          "seq": 29,
+          "at": "2026-11-28T06:21:29.373Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mx00vc7xpn9ou",
+          "actor": "admin",
+          "action": "NC_DETECTED",
+          "entity": "ncs",
+          "entityId": "nc_mx00vc7xb2ach",
+          "meta": {
+            "ref": "NC-2026-0002",
+            "crewId": "cr4",
+            "rule": "STCW_REST/REST_SPLIT_COUNT"
+          },
+          "prev": "4aee659253a3f250970db47d43e69e4250962854a9b98c5c3676825e4ad1bcad",
+          "hash": "b850061cf7f436475564a805cac2836b5fb5c658042cfffecacd0fa77eeac397"
+        },
+        {
+          "seq": 30,
+          "at": "2026-11-28T06:21:29.373Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mx00vc7xqf20p",
+          "actor": "admin",
+          "action": "OBLIGATION_CREATED",
+          "entity": "obligations",
+          "entityId": "ob_mx00vc7xrr8ky",
+          "meta": {
+            "ref": "OB-2026-0003",
+            "type": "NC_CORRECTIVE_ACTION",
+            "crewId": "cr4",
+            "sourceRef": "NC-2026-0002"
+          },
+          "prev": "b850061cf7f436475564a805cac2836b5fb5c658042cfffecacd0fa77eeac397",
+          "hash": "5853e270b1b4388d850134b4286d01f71a69b26e557ade55f18ddcfd238a3ff2"
+        },
+        {
+          "seq": 31,
+          "at": "2026-11-28T06:21:29.392Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mx00vc8g2gyut",
+          "actor": "admin",
+          "action": "NC_DETECTED",
+          "entity": "ncs",
+          "entityId": "nc_mx00vc8grvlh9",
+          "meta": {
+            "ref": "NC-2026-0003",
+            "crewId": "cr6",
+            "rule": "STCW_REST/REST_SPLIT_COUNT"
+          },
+          "prev": "5853e270b1b4388d850134b4286d01f71a69b26e557ade55f18ddcfd238a3ff2",
+          "hash": "c5d8373cea27a40c30ae713e55502f08390fba0f259d0cc2e6b0849c0519dbae"
+        },
+        {
+          "seq": 32,
+          "at": "2026-11-28T06:21:29.392Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mx00vc8g6mipm",
+          "actor": "admin",
+          "action": "OBLIGATION_CREATED",
+          "entity": "obligations",
+          "entityId": "ob_mx00vc8g1pug4",
+          "meta": {
+            "ref": "OB-2026-0004",
+            "type": "NC_CORRECTIVE_ACTION",
+            "crewId": "cr6",
+            "sourceRef": "NC-2026-0003"
+          },
+          "prev": "c5d8373cea27a40c30ae713e55502f08390fba0f259d0cc2e6b0849c0519dbae",
+          "hash": "d530e5e9d70c8bc8b833b08da0f9316a97538b7cc7ad9ba650dd5e212a43f050"
+        },
+        {
+          "seq": 33,
+          "at": "2026-11-28T06:21:29.392Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mx00vc8gqvbgh",
+          "actor": "admin",
+          "action": "NC_DETECTED",
+          "entity": "ncs",
+          "entityId": "nc_mx00vc8g47hcm",
+          "meta": {
+            "ref": "NC-2026-0004",
+            "crewId": "cr6",
+            "rule": "STCW_REST/REST_SPLIT_COUNT"
+          },
+          "prev": "d530e5e9d70c8bc8b833b08da0f9316a97538b7cc7ad9ba650dd5e212a43f050",
+          "hash": "c26b617eeba42b8d2954991f27243355fcb96745a1c91526719d0a7c0dc9d3e4"
+        },
+        {
+          "seq": 34,
+          "at": "2026-11-28T06:21:29.393Z",
+          "vesselId": "IMO9734512",
+          "correlationId": "cor_mx00vc8hkbxbj",
+          "actor": "admin",
+          "action": "OBLIGATION_CREATED",
+          "entity": "obligations",
+          "entityId": "ob_mx00vc8hlikkt",
+          "meta": {
+            "ref": "OB-2026-0005",
+            "type": "NC_CORRECTIVE_ACTION",
+            "crewId": "cr6",
+            "sourceRef": "NC-2026-0004"
+          },
+          "prev": "c26b617eeba42b8d2954991f27243355fcb96745a1c91526719d0a7c0dc9d3e4",
+          "hash": "12bce192c9ae33774c03680a92ae43ed6520325131cf0e14cff227af123ec6aa"
+        }
+      ],
+      "forecasts": [],
+      "configHistory": [],
+      "runs": [
+        {
+          "id": "run_mx00vc5zljez8",
+          "asOf": "2026-11-28T06:21:00.000Z",
+          "engineVersion": "crewtime-engine 1.1.0 (NAV-TECH-REG-001 v1.1)",
+          "inputWatermark": "64540a2f0d0e39e4",
+          "ruleVersion": "f3d51b782a6b",
+          "initiatedBy": "admin",
+          "results": [
+            {
+              "crewId": "cr1",
+              "ruleSet": "STCW_REST",
+              "status": "NOT_APPLICABLE"
+            },
+            {
+              "crewId": "cr2",
+              "ruleSet": "STCW_REST",
+              "status": "COMPLIANT"
+            },
+            {
+              "crewId": "cr3",
+              "ruleSet": "STCW_REST",
+              "status": "COMPLIANT"
+            },
+            {
+              "crewId": "cr4",
+              "ruleSet": "STCW_REST",
+              "status": "ACTUAL_NC"
+            },
+            {
+              "crewId": "cr5",
+              "ruleSet": "STCW_REST",
+              "status": "NOT_APPLICABLE"
+            },
+            {
+              "crewId": "cr6",
+              "ruleSet": "STCW_REST",
+              "status": "ACTUAL_NC"
+            },
+            {
+              "crewId": "cr7",
+              "ruleSet": "STCW_REST",
+              "status": "NOT_APPLICABLE"
+            },
+            {
+              "crewId": "cr8",
+              "ruleSet": "STCW_REST",
+              "status": "NOT_APPLICABLE"
+            },
+            {
+              "crewId": "cr9",
+              "ruleSet": "STCW_REST",
+              "status": "COMPLIANT"
+            },
+            {
+              "crewId": "cr10",
+              "ruleSet": "STCW_REST",
+              "status": "NOT_APPLICABLE"
+            }
+          ],
+          "sig": "[{\"crewId\":\"cr1\",\"ruleSet\":\"STCW_REST\",\"status\":\"NOT_APPLICABLE\"},{\"crewId\":\"cr2\",\"ruleSet\":\"STCW_REST\",\"status\":\"COMPLIANT\"},{\"crewId\":\"cr3\",\"ruleSet\":\"STCW_REST\",\"status\":\"COMPLIANT\"},{\"crewId\":\"cr4\",\"ruleSet\":\"STCW_REST\",\"status\":\"ACTUAL_NC\"},{\"crewId\":\"cr5\",\"ruleSet\":\"STCW_REST\",\"status\":\"NOT_APPLICABLE\"},{\"crewId\":\"cr6\",\"ruleSet\":\"STCW_REST\",\"status\":\"ACTUAL_NC\"},{\"crewId\":\"cr7\",\"ruleSet\":\"STCW_REST\",\"status\":\"NOT_APPLICABLE\"},{\"crewId\":\"cr8\",\"ruleSet\":\"STCW_REST\",\"status\":\"NOT_APPLICABLE\"},{\"crewId\":\"cr9\",\"ruleSet\":\"STCW_REST\",\"status\":\"COMPLIANT\"},{\"crewId\":\"cr10\",\"ruleSet\":\"STCW_REST\",\"status\":\"NOT_APPLICABLE\"}]"
+        }
+      ],
+      "backups": [],
+      "consents": [],
+      "syncOutbox": [
+        {
+          "id": "sx_mwzxl60bvqg9i",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl609fru01",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.914Z",
+          "payloadHash": "cd5330caa9952411c475593cfad63a47d394471bab3946445f7c5556c4f4e5e0",
+          "createdAt": "2026-11-28T04:49:35.914Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60cpii9q",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60bov0pj",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.916Z",
+          "payloadHash": "f393f613930c2556a76547566c1d0f402563177e64afb9d1244325892bc9aa2c",
+          "createdAt": "2026-11-28T04:49:35.916Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60d2dp94",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60cyiu2b",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.917Z",
+          "payloadHash": "1244317266cdaea9b188d0bcabdcc819e1cf5121629d590ac9254a046fd6aba7",
+          "createdAt": "2026-11-28T04:49:35.917Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60fp0qh8",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60dlqf52",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.918Z",
+          "payloadHash": "2072900e0a21b90d555fedc71c484a1deda14b6f07f99e4547aa1d94e853b018",
+          "createdAt": "2026-11-28T04:49:35.918Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60gy5dk7",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60fm3b1s",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.920Z",
+          "payloadHash": "35a9e96bffb2da161464904161fd01982280775ee0604163a1449f6f1ed6b2b8",
+          "createdAt": "2026-11-28T04:49:35.920Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60h6wci4",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60gy57x5",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.921Z",
+          "payloadHash": "7ff0b0793d6e34709db563ec7c267ba490ca29d1fc91f484eb3d698b2422b5bf",
+          "createdAt": "2026-11-28T04:49:35.921Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60jox6zi",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60hxvvn8",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.922Z",
+          "payloadHash": "f33e03dffe1e28acfd93cf22543972bd1460ed59b4fc06de7a69bb704c2699ad",
+          "createdAt": "2026-11-28T04:49:35.922Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60kvfbif",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60jo6j1j",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.923Z",
+          "payloadHash": "caa4bbb2fead1f59595131f1f7314de31b1fb0814703313f2c32ec80ec98705f",
+          "createdAt": "2026-11-28T04:49:35.923Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60mft7o6",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60lbz5uq",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.925Z",
+          "payloadHash": "550eee550379d76d04535dd680dea0c1bd60da7b1456c6a0479dede7d425e534",
+          "createdAt": "2026-11-28T04:49:35.925Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60n5c99n",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60mxt35j",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.926Z",
+          "payloadHash": "4b35a1f0c0b3ef23338606fb01192b6d322561214de228ec14d00934e39c144b",
+          "createdAt": "2026-11-28T04:49:35.926Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60ockew5",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60n7e6p5",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.928Z",
+          "payloadHash": "7e6e48e86aa364ac2c2da011c8e514807e2a16404a3c25b890693379251d7fe9",
+          "createdAt": "2026-11-28T04:49:35.928Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60pn6gx3",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60o5cz9s",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.929Z",
+          "payloadHash": "bbdf2b51b20efd950434c1dbc902e8e92ad829c86ff478ee8e524cfdcf15539a",
+          "createdAt": "2026-11-28T04:49:35.929Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60qduymr",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60pjq9tp",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.930Z",
+          "payloadHash": "544960c62c5e4f43e9b69d6201f70ea0f788be2358731e347b7d9673c945cf9f",
+          "createdAt": "2026-11-28T04:49:35.930Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60sbvmjr",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60q6eext",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.931Z",
+          "payloadHash": "02104968fea196333aec6067353ef2a6b7421c8d360b8ae846b946b0f47bcea6",
+          "createdAt": "2026-11-28T04:49:35.931Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60s80b7t",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60sn5z73",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.932Z",
+          "payloadHash": "0de9bc526c4cac903800996534f89a5fe6da65d88d1b3c01bb996431949c0c85",
+          "createdAt": "2026-11-28T04:49:35.932Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60tqaul3",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60sdvin1",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.933Z",
+          "payloadHash": "1cf74c38301497a8b724b1d6e61cfc401332b6d5cdfb78b2fba77d2bb35623aa",
+          "createdAt": "2026-11-28T04:49:35.933Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60u08740",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60ttifrz",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.934Z",
+          "payloadHash": "9303e7c93d14847e3356c612fd6e1a77a0e8934ae880a7ca46e6264813df7564",
+          "createdAt": "2026-11-28T04:49:35.934Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60vtv2kh",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60vm8pgz",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.935Z",
+          "payloadHash": "1a77737015a7c132b64e3161bed71df7c223b6030ca3c5cdb4b31ef4acb35de0",
+          "createdAt": "2026-11-28T04:49:35.935Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60wbu6x5",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60wmwz8x",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.936Z",
+          "payloadHash": "09708be0e3433b3f3c028aae570af1700004edc599e2d3d874bd1b61f671f409",
+          "createdAt": "2026-11-28T04:49:35.936Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60y90kem",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60w0ahzx",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.937Z",
+          "payloadHash": "92a9f46a41d0e1b43e0cea285d487229dc3820c78eb4bbd8c9d8da8505581218",
+          "createdAt": "2026-11-28T04:49:35.937Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl60zwc6e2",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60yj6h0x",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.938Z",
+          "payloadHash": "f387a44565563e53e7be5ee556f2d3136d4c14d9078e20ecf0aa4a6cc7ec1d6d",
+          "createdAt": "2026-11-28T04:49:35.938Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl610fc7mi",
+          "vesselId": "IMO9734512",
+          "entityType": "biometric_events",
+          "entityId": "ev_mwzxl60zzuvi6",
+          "entityVersion": 1,
+          "operation": "EVENT_RECEIVED",
+          "eventTime": "2026-11-28T04:49:35.940Z",
+          "payloadHash": "bf915bf7d53d05bbd863a182285689d9b993bd0198aa8187ab3b1fb47ad49c8d",
+          "createdAt": "2026-11-28T04:49:35.940Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl611nlnwy",
+          "vesselId": "IMO9734512",
+          "entityType": "operations",
+          "entityId": "",
+          "entityVersion": 1,
+          "operation": "DRILL_RECORDED",
+          "eventTime": "2026-11-28T04:49:35.941Z",
+          "payloadHash": "960e9cdbfc5a044c9462f1328bc1041932ef6aa2e57b7bf05a060d3d77f6b8b6",
+          "createdAt": "2026-11-28T04:49:35.941Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mwzxl612clv2s",
+          "vesselId": "IMO9734512",
+          "entityType": "obligations",
+          "entityId": "ob_mwzxl611p2x67",
+          "entityVersion": 1,
+          "operation": "OBLIGATION_CREATED",
+          "eventTime": "2026-11-28T04:49:35.942Z",
+          "payloadHash": "d3d7331ba38a3d89b71ef9f9f3fcae70b075186c1eb0e246f86ab2b75f7792b3",
+          "createdAt": "2026-11-28T04:49:35.942Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mx00vc7we9jez",
+          "vesselId": "IMO9734512",
+          "entityType": "ncs",
+          "entityId": "nc_mx00vc7wuxd8g",
+          "entityVersion": 1,
+          "operation": "NC_DETECTED",
+          "eventTime": "2026-11-28T06:21:29.372Z",
+          "payloadHash": "d8bb02526b24a4f50d50295435f7350c45ebba0ddd871d95e886e934be3b7fe6",
+          "createdAt": "2026-11-28T06:21:29.372Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mx00vc7xbn7yu",
+          "vesselId": "IMO9734512",
+          "entityType": "obligations",
+          "entityId": "ob_mx00vc7xu5kox",
+          "entityVersion": 1,
+          "operation": "OBLIGATION_CREATED",
+          "eventTime": "2026-11-28T06:21:29.373Z",
+          "payloadHash": "4aee659253a3f250970db47d43e69e4250962854a9b98c5c3676825e4ad1bcad",
+          "createdAt": "2026-11-28T06:21:29.373Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mx00vc7xwgq3g",
+          "vesselId": "IMO9734512",
+          "entityType": "ncs",
+          "entityId": "nc_mx00vc7xb2ach",
+          "entityVersion": 1,
+          "operation": "NC_DETECTED",
+          "eventTime": "2026-11-28T06:21:29.373Z",
+          "payloadHash": "b850061cf7f436475564a805cac2836b5fb5c658042cfffecacd0fa77eeac397",
+          "createdAt": "2026-11-28T06:21:29.373Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mx00vc7yptntb",
+          "vesselId": "IMO9734512",
+          "entityType": "obligations",
+          "entityId": "ob_mx00vc7xrr8ky",
+          "entityVersion": 1,
+          "operation": "OBLIGATION_CREATED",
+          "eventTime": "2026-11-28T06:21:29.373Z",
+          "payloadHash": "5853e270b1b4388d850134b4286d01f71a69b26e557ade55f18ddcfd238a3ff2",
+          "createdAt": "2026-11-28T06:21:29.373Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mx00vc8gxn53b",
+          "vesselId": "IMO9734512",
+          "entityType": "ncs",
+          "entityId": "nc_mx00vc8grvlh9",
+          "entityVersion": 1,
+          "operation": "NC_DETECTED",
+          "eventTime": "2026-11-28T06:21:29.392Z",
+          "payloadHash": "c5d8373cea27a40c30ae713e55502f08390fba0f259d0cc2e6b0849c0519dbae",
+          "createdAt": "2026-11-28T06:21:29.392Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mx00vc8g8npg7",
+          "vesselId": "IMO9734512",
+          "entityType": "obligations",
+          "entityId": "ob_mx00vc8g1pug4",
+          "entityVersion": 1,
+          "operation": "OBLIGATION_CREATED",
+          "eventTime": "2026-11-28T06:21:29.392Z",
+          "payloadHash": "d530e5e9d70c8bc8b833b08da0f9316a97538b7cc7ad9ba650dd5e212a43f050",
+          "createdAt": "2026-11-28T06:21:29.392Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mx00vc8hnmg6r",
+          "vesselId": "IMO9734512",
+          "entityType": "ncs",
+          "entityId": "nc_mx00vc8g47hcm",
+          "entityVersion": 1,
+          "operation": "NC_DETECTED",
+          "eventTime": "2026-11-28T06:21:29.392Z",
+          "payloadHash": "c26b617eeba42b8d2954991f27243355fcb96745a1c91526719d0a7c0dc9d3e4",
+          "createdAt": "2026-11-28T06:21:29.392Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        },
+        {
+          "id": "sx_mx00vc8h1olsx",
+          "vesselId": "IMO9734512",
+          "entityType": "obligations",
+          "entityId": "ob_mx00vc8hlikkt",
+          "entityVersion": 1,
+          "operation": "OBLIGATION_CREATED",
+          "eventTime": "2026-11-28T06:21:29.393Z",
+          "payloadHash": "12bce192c9ae33774c03680a92ae43ed6520325131cf0e14cff227af123ec6aa",
+          "createdAt": "2026-11-28T06:21:29.393Z",
+          "attempts": 1,
+          "status": "ACKNOWLEDGED",
+          "lastError": "",
+          "acknowledgedAt": "2026-11-28T06:21:29.431Z"
+        }
+      ],
+      "packages": [],
+      "acks": [],
+      "proc": {
+        "ev_mwzxl609fru01": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.915Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60bov0pj": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_END",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.916Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60cyiu2b": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.917Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60dlqf52": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_END",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.919Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60fm3b1s": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.920Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60gy57x5": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_END",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.921Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60hxvvn8": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.923Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60jo6j1j": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_END",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.924Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60lbz5uq": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.926Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60mxt35j": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_END",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.927Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60n7e6p5": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.928Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60o5cz9s": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_END",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.929Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60pjq9tp": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.930Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60q6eext": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_END",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.932Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60sn5z73": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.932Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60sdvin1": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_END",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.933Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60ttifrz": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.934Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60vm8pgz": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_END",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.935Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60wmwz8x": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.936Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60w0ahzx": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_START",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.938Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60yj6h0x": {
+          "state": "ACCEPTED",
+          "interpreted": "WORK_END",
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.939Z",
+          "pendingConfirm": false
+        },
+        "ev_mwzxl60zzuvi6": {
+          "state": "AMBIGUOUS",
+          "interpreted": null,
+          "duplicate": false,
+          "outOfOrder": false,
+          "drift": false,
+          "at": "2026-11-28T04:49:35.940Z",
+          "pendingConfirm": false,
+          "note": "Left for supervisor",
+          "manual": true
+        }
+      },
+      "config": {
+        "packageVersion": "RP-2026.11-local",
+        "packageReceived": "2026-11-28T04:49:35.912Z",
+        "profiles": {
+          "MLC": {
+            "enabled": false,
+            "formulation": "REST_MIN",
+            "restQualifyMin": 60,
+            "drill": "COUNT_AND_ASSESS",
+            "agreement": {
+              "enabled": false,
+              "reference": "",
+              "restMin24": 600,
+              "restMin7d": 4620,
+              "workMax24": 840,
+              "workMax7d": 4320
+            }
+          },
+          "STCW": {
+            "enabled": true,
+            "restQualifyMin": 60,
+            "drill": "COUNT_AND_ASSESS",
+            "para9": {
+              "adopted": false,
+              "flagRef": ""
+            }
+          },
+          "US": {
+            "enabled": false,
+            "restQualifyMin": 60,
+            "scopeNote": "US-flag vessels only (to be confirmed by legal reviewer — OI-02)",
+            "tanker": {
+              "enabled": true,
+              "drill": "COUNT_BUT_EXEMPT"
+            },
+            "stcwRest": {
+              "enabled": true,
+              "drill": "COUNT_AND_ASSESS"
+            }
+          }
+        },
+        "attentionMargin": 60,
+        "imminentLead": 360,
+        "horizon": 4320,
+        "openSessionLimit": 960,
+        "scheduleAsActual": true
+      },
+      "recipients": [
+        {
+          "email": "master@navium-spirit.vessel",
+          "severities": [
+            "IMMINENT_NC",
+            "ACTUAL_NC"
+          ]
+        },
+        {
+          "email": "dpa@navium.shore",
+          "severities": [
+            "ACTUAL_NC"
+          ]
+        }
+      ],
+      "online": true,
+      "retention": [
+        {
+          "category": "Hours of work and rest records",
+          "period": "5 years after the record date",
+          "legalHold": false,
+          "basis": "Flag / company requirement — to confirm"
+        },
+        {
+          "category": "Raw terminal events and audit log",
+          "period": "5 years",
+          "legalHold": false,
+          "basis": "Evidence for inspections and disputes"
+        },
+        {
+          "category": "N/C register, exceptions and approvals",
+          "period": "5 years after closure",
+          "legalHold": false,
+          "basis": "ISM records"
+        },
+        {
+          "category": "Biometric templates",
+          "period": "Until sign-off or consent withdrawal",
+          "legalHold": false,
+          "basis": "Data minimisation (DPDP Act 2023 / PDPA / GDPR)"
+        },
+        {
+          "category": "Email and notification logs",
+          "period": "2 years",
+          "legalHold": false,
+          "basis": "Operational"
+        }
+      ],
+      "seq": {
+        "nc": 4,
+        "ex": 0,
+        "cr": 0,
+        "ob": 5,
+        "mn": 1
+      },
+      "shoreStore": {
+        "records": {
+          "biometric_events|ev_mwzxl609fru01|1": {
+            "payloadHash": "cd5330caa9952411c475593cfad63a47d394471bab3946445f7c5556c4f4e5e0",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60bov0pj|1": {
+            "payloadHash": "f393f613930c2556a76547566c1d0f402563177e64afb9d1244325892bc9aa2c",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60cyiu2b|1": {
+            "payloadHash": "1244317266cdaea9b188d0bcabdcc819e1cf5121629d590ac9254a046fd6aba7",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60dlqf52|1": {
+            "payloadHash": "2072900e0a21b90d555fedc71c484a1deda14b6f07f99e4547aa1d94e853b018",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60fm3b1s|1": {
+            "payloadHash": "35a9e96bffb2da161464904161fd01982280775ee0604163a1449f6f1ed6b2b8",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60gy57x5|1": {
+            "payloadHash": "7ff0b0793d6e34709db563ec7c267ba490ca29d1fc91f484eb3d698b2422b5bf",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60hxvvn8|1": {
+            "payloadHash": "f33e03dffe1e28acfd93cf22543972bd1460ed59b4fc06de7a69bb704c2699ad",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60jo6j1j|1": {
+            "payloadHash": "caa4bbb2fead1f59595131f1f7314de31b1fb0814703313f2c32ec80ec98705f",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60lbz5uq|1": {
+            "payloadHash": "550eee550379d76d04535dd680dea0c1bd60da7b1456c6a0479dede7d425e534",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60mxt35j|1": {
+            "payloadHash": "4b35a1f0c0b3ef23338606fb01192b6d322561214de228ec14d00934e39c144b",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60n7e6p5|1": {
+            "payloadHash": "7e6e48e86aa364ac2c2da011c8e514807e2a16404a3c25b890693379251d7fe9",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60o5cz9s|1": {
+            "payloadHash": "bbdf2b51b20efd950434c1dbc902e8e92ad829c86ff478ee8e524cfdcf15539a",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60pjq9tp|1": {
+            "payloadHash": "544960c62c5e4f43e9b69d6201f70ea0f788be2358731e347b7d9673c945cf9f",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60q6eext|1": {
+            "payloadHash": "02104968fea196333aec6067353ef2a6b7421c8d360b8ae846b946b0f47bcea6",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60sn5z73|1": {
+            "payloadHash": "0de9bc526c4cac903800996534f89a5fe6da65d88d1b3c01bb996431949c0c85",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60sdvin1|1": {
+            "payloadHash": "1cf74c38301497a8b724b1d6e61cfc401332b6d5cdfb78b2fba77d2bb35623aa",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60ttifrz|1": {
+            "payloadHash": "9303e7c93d14847e3356c612fd6e1a77a0e8934ae880a7ca46e6264813df7564",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60vm8pgz|1": {
+            "payloadHash": "1a77737015a7c132b64e3161bed71df7c223b6030ca3c5cdb4b31ef4acb35de0",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60wmwz8x|1": {
+            "payloadHash": "09708be0e3433b3f3c028aae570af1700004edc599e2d3d874bd1b61f671f409",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60w0ahzx|1": {
+            "payloadHash": "92a9f46a41d0e1b43e0cea285d487229dc3820c78eb4bbd8c9d8da8505581218",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60yj6h0x|1": {
+            "payloadHash": "f387a44565563e53e7be5ee556f2d3136d4c14d9078e20ecf0aa4a6cc7ec1d6d",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "biometric_events|ev_mwzxl60zzuvi6|1": {
+            "payloadHash": "bf915bf7d53d05bbd863a182285689d9b993bd0198aa8187ab3b1fb47ad49c8d",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "operations||1": {
+            "payloadHash": "960e9cdbfc5a044c9462f1328bc1041932ef6aa2e57b7bf05a060d3d77f6b8b6",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "obligations|ob_mwzxl611p2x67|1": {
+            "payloadHash": "d3d7331ba38a3d89b71ef9f9f3fcae70b075186c1eb0e246f86ab2b75f7792b3",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "ncs|nc_mx00vc7wuxd8g|1": {
+            "payloadHash": "d8bb02526b24a4f50d50295435f7350c45ebba0ddd871d95e886e934be3b7fe6",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "obligations|ob_mx00vc7xu5kox|1": {
+            "payloadHash": "4aee659253a3f250970db47d43e69e4250962854a9b98c5c3676825e4ad1bcad",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "ncs|nc_mx00vc7xb2ach|1": {
+            "payloadHash": "b850061cf7f436475564a805cac2836b5fb5c658042cfffecacd0fa77eeac397",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "obligations|ob_mx00vc7xrr8ky|1": {
+            "payloadHash": "5853e270b1b4388d850134b4286d01f71a69b26e557ade55f18ddcfd238a3ff2",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "ncs|nc_mx00vc8grvlh9|1": {
+            "payloadHash": "c5d8373cea27a40c30ae713e55502f08390fba0f259d0cc2e6b0849c0519dbae",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "obligations|ob_mx00vc8g1pug4|1": {
+            "payloadHash": "d530e5e9d70c8bc8b833b08da0f9316a97538b7cc7ad9ba650dd5e212a43f050",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "ncs|nc_mx00vc8g47hcm|1": {
+            "payloadHash": "c26b617eeba42b8d2954991f27243355fcb96745a1c91526719d0a7c0dc9d3e4",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          },
+          "obligations|ob_mx00vc8hlikkt|1": {
+            "payloadHash": "12bce192c9ae33774c03680a92ae43ed6520325131cf0e14cff227af123ec6aa",
+            "receivedAt": "2026-11-28T06:21:29.431Z"
+          }
+        },
+        "conflicts": []
+      }
+    }
+  }
+}

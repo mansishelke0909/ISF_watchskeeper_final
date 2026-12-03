@@ -1,0 +1,9 @@
+{
+  "name": "navium-crew-watchkeeper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Navium Crew & Watchkeeper Management System — hours of work/rest, STCW/MLC compliance, overtime and official reports",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
